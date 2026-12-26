@@ -18,7 +18,7 @@ const sky = (h) => {
 const rows = PEOPLE.map(([name, city, offset]) => {
   const el = document.createElement('div');
   el.className = 'row';
-  el.innerHTML = `<header><span>${name}</span><small>${city}</small><time></time></header><div class="cells"></div>`;
+  el.innerHTML = `<header><span class="heading">${name}</span><small>${city}</small><time class="num"></time></header><div class="cells"></div>`;
   const cells = Array.from({ length: 24 }, (_, i) => {
     const c = document.createElement('i');
     c.style.left = `${i * CELL + (CELL - 14) / 2}px`;

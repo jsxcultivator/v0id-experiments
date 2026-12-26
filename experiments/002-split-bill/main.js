@@ -19,7 +19,7 @@ const people = [
   el.innerHTML = `<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="${face}"/>
     <g><ellipse class="eye" cx="18" cy="21" rx="2.8" ry="3.6" fill="${ink}"/><ellipse class="eye" cx="34" cy="21" rx="2.8" ry="3.6" fill="${ink}"/>
     <path fill="${ink}" stroke="${ink}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-    <div><small>${name}</small><b></b></div>`;
+    <div><small>${name}</small><b class="num"></b></div>`;
   bar.append(el);
   return { el, name, features: el.querySelector('g'), eyes: [...el.querySelectorAll('.eye')], mouth: el.querySelector('path'), amount: el.querySelector('b') };
 });

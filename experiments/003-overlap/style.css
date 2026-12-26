@@ -7,8 +7,9 @@ main { width: 440px; }
 .row header > * { background: #f7f7f7; }
 .row header span { padding-right: 6px; margin-right: -6px; }
 .row header small, .row header time { box-shadow: 0 0 0 4px #f7f7f7; }
-.row header small { color: #838383; font-size: 13px; font-weight: 400; }
-.row time { margin-left: auto; font-variant-numeric: tabular-nums; color: color-mix(in oklab, #202020, #a5a5a5 calc(var(--asleep) * 100%)); }
+.row header small { color: #838383; font-size: 14px; }
+.row .heading { font-size: 16px; }
+.row time { margin-left: auto; color: color-mix(in oklab, #202020, #a5a5a5 calc(var(--asleep) * 100%)); }
 .cells { position: relative; height: 44px; }
 .cells i { position: absolute; top: 5px; width: 14px; height: 34px; border-radius: 5px; }
 #win { position: absolute; left: 0; top: -14px; width: 24px; height: 294px; cursor: grab; touch-action: none; border-radius: 10px; }

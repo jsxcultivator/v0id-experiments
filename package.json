@@ -10,7 +10,10 @@
     "assets": "node scripts/assets.mjs"
   },
   "devDependencies": {
+    "@fontsource-variable/geist": "^6.0.0",
+    "@fontsource-variable/geist-mono": "^6.0.0",
     "@fontsource-variable/inter": "^6.0.0",
+    "allo-font": "^1.2.5",
     "playwright": "^1.66.1"
   }
 }

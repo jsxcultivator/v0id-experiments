@@ -1,11 +1,17 @@
-@font-face { font-family: "Inter"; src: url("../fonts/inter.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Allo"; src: url("../fonts/allo.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Geist"; src: url("../fonts/geist.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Geist Mono"; src: url("../fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; }
+
+/* Type: Allo for headings and buttons, Geist for body, Geist Mono for numbers. */
+.heading { font-family: "Allo", sans-serif; font-weight: 600; font-variation-settings: "ROND" 32; letter-spacing: -0.01em; }
+.num { font-family: "Geist Mono", monospace; font-weight: 400; letter-spacing: -0.03em; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   min-height: 100dvh; display: grid; place-items: center; overflow: hidden;
   background: #f7f7f7; color: #202020;
-  font: 500 15px/1.2 "Inter", sans-serif; letter-spacing: -0.012em;
+  font: 400 15px/1.2 "Geist", sans-serif; letter-spacing: -0.005em;
   -webkit-font-smoothing: antialiased; user-select: none; -webkit-user-select: none;
 }
-button { font: inherit; letter-spacing: inherit; border: 0; cursor: pointer; }
+button { font: 550 16px/1.2 "Allo", sans-serif; font-variation-settings: "ROND" 32; letter-spacing: -0.005em; border: 0; cursor: pointer; }
 :focus-visible { outline: 2px solid #202020; outline-offset: 3px; }
 @media (max-width: 460px) { main { zoom: .78; } }

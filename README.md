@@ -40,6 +40,6 @@ npm run record -- 002-split-bill
 
 You need Chrome and ffmpeg. The recorder uses real mouse input and moves time forward one frame at a time, so the video is smooth even on a slow computer.
 
-## Font
+## Fonts
 
-[Inter](https://github.com/rsms/inter), under the SIL Open Font License.
+[Allo](https://allo.joshpuckett.me) by Josh Puckett, [Geist and Geist Mono](https://github.com/vercel/geist-font), and [Inter](https://github.com/rsms/inter), all under the SIL Open Font License.
