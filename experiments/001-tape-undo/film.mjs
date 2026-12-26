@@ -1,9 +1,10 @@
 // The camera script. Every action is real mouse input on the live component.
 export default async function film({ wait, moveTo, center, down, up }) {
   await wait(0.5);
-  for (const [name, pause] of [['Bassline on the bus', 0.75], ['Second verse maybe', 0.4], ['Kitchen chorus', 0.8]]) {
+  for (const [name, pause] of [['Bassline on the bus', 0.6], ['Second verse maybe', 0.45], ['Kitchen chorus', 0.8]]) {
     await moveTo(await center(`[aria-label="Delete ${name}"]`), 0.55);
-    await down(); await wait(0.07); await up();
+    await wait(0.3); // let the red register
+    await down(); await wait(0.09); await up();
     await wait(pause);
   }
   const h = await center('#head');

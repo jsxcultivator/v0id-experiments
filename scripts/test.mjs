@@ -17,13 +17,21 @@ const settle = async (p, n) => { await p.waitForFunction((n) => window.demo.stat
 const del = (p, name) => p.getByRole('button', { name: `Delete ${name}` }).click();
 
 let p = await open();
+const trash = p.getByRole('button', { name: 'Delete Rain, window open' });
+await trash.hover(); await p.waitForTimeout(500);
+assert.equal(await trash.evaluate((e) => getComputedStyle(e).backgroundColor), 'rgba(255, 219, 220, 0.75)');
+assert.equal(await p.evaluate(() => document.querySelectorAll('.bars i')[40].style.background.includes('100%')), true);
+await p.mouse.move(5, 5); await p.waitForTimeout(500);
+assert.equal(await trash.evaluate((e) => getComputedStyle(e).backgroundColor), 'rgba(255, 219, 220, 0)');
 await del(p, 'Kitchen chorus'); await del(p, 'Mum humming'); // second click lands mid-animation
 assert.deepEqual((await settle(p, 2)).gone, [1, 0, 0, 0, 1]);
 const box = await p.locator('#head').boundingBox(); const x = box.x + 1, y = box.y + 25;
 await p.mouse.move(x, y); await p.mouse.down(); await p.mouse.move(x - 34, y, { steps: 5 });
 await p.waitForTimeout(300);
 const half = (await state(p)).head; assert.ok(Math.abs(half - 1.5) < 0.02, `half scrub was ${half}`);
-await p.mouse.move(x - 136, y, { steps: 8 }); await p.waitForTimeout(300); await p.mouse.up();
+await p.mouse.move(x - 136, y, { steps: 8 }); await p.waitForTimeout(400);
+assert.ok(await p.locator('#tip span').first().evaluate((e) => +e.style.opacity) > 0.99); // 'All restored'
+await p.mouse.up();
 assert.deepEqual((await settle(p, 0)).gone, [0, 0, 0, 0, 0]);
 await p.locator('#rail').focus(); await p.keyboard.press('End'); await settle(p, 2);
 await p.keyboard.press('Control+z'); await settle(p, 1);

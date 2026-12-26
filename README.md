@@ -25,4 +25,4 @@ This needs Chrome and ffmpeg. The recorder uses real mouse input and advances th
 
 ## Font
 
-[Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), under the SIL Open Font License.
+[Inter](https://github.com/rsms/inter), under the SIL Open Font License.
