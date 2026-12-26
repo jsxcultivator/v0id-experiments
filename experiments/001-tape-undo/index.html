@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tape undo</title>
+<link rel="stylesheet" href="./style.css">
+<main class="stage" id="stage">
+  <section class="card" id="card" aria-label="Recordings">
+    <p class="empty" id="empty">Drag back to restore</p>
+    <ul id="rows"></ul>
+  </section>
+  <div class="rail" id="rail" role="slider" tabindex="0" aria-label="Deleted recordings" aria-valuemin="0">
+    <i class="slots"></i><i class="head" id="head"></i>
+  </div>
+  <div class="bars" id="bars" aria-hidden="true"></div>
+</main>
+<script type="module" src="./main.js"></script>
+</html>

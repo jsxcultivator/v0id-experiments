@@ -1,0 +1,14 @@
+{
+  "name": "v0id-experiments",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node scripts/test.mjs",
+    "record": "node scripts/record.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.0",
+    "playwright": "^1.66.1"
+  }
+}
