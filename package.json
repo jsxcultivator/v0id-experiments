@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "test": "node scripts/test.mjs",
-    "record": "node scripts/record.mjs"
+    "record": "node scripts/record.mjs",
+    "post": "node scripts/post.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/inter": "^6.0.0",
