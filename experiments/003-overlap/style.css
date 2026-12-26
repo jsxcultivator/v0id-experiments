@@ -1,0 +1,31 @@
+main { width: 440px; }
+#days { position: relative; }
+.row { height: 98px; }
+.row header { display: flex; align-items: baseline; gap: 6px; height: 28px; padding: 0 2px; }
+/* Text sits above the line and masks it, so the line never crosses a name or a time. */
+.row header { position: relative; z-index: 1; pointer-events: none; }
+.row header > * { background: #f7f7f7; }
+.row header span { padding-right: 6px; margin-right: -6px; }
+.row header small, .row header time { box-shadow: 0 0 0 4px #f7f7f7; }
+.row header small { color: #838383; font-size: 13px; font-weight: 400; }
+.row time { margin-left: auto; font-variant-numeric: tabular-nums; color: color-mix(in oklab, #202020, #a5a5a5 calc(var(--asleep) * 100%)); }
+.cells { position: relative; height: 44px; }
+.cells i { position: absolute; top: 5px; width: 14px; height: 34px; border-radius: 5px; }
+#win { position: absolute; left: 0; top: -14px; width: 24px; height: 294px; cursor: grab; touch-action: none; border-radius: 10px; }
+#win:active { cursor: grabbing; }
+#win::before {
+  content: ""; position: absolute; left: 11px; top: 0; bottom: 6px; width: 2px; border-radius: 2px;
+  background: color-mix(in oklab, #202020, #30a46c calc(var(--ok) * 100%));
+}
+#win::after {
+  content: ""; position: absolute; left: 5px; top: -8px; width: 14px; height: 14px; border-radius: 50%;
+  background: color-mix(in oklab, #202020, #30a46c calc(var(--ok) * 100%));
+  transform: scale(calc(1 + var(--hot) * .25));
+}
+#invite {
+  position: relative; display: block; width: 100%; height: 48px; margin-top: 2px; border-radius: 16px; overflow: hidden;
+  background: color-mix(in oklab, #ececec, #2b9a66 calc(var(--ok) * 100%));
+  transform: scale(calc(1 - var(--press) * .03));
+}
+#invite[aria-disabled=true] { cursor: default; }
+#invite span { position: absolute; inset: 0; display: grid; place-items: center; }
