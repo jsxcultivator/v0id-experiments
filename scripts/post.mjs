@@ -31,8 +31,8 @@ const { channels } = await gql('query($o: OrganizationId!) { channels(input: { o
 const x = channels.filter((c) => c.service === 'twitter' && !c.isDisconnected);
 if (x.length !== 1) throw new Error(`Expected one connected X account, found ${x.length}`);
 
-// Random times fall between 8:00 and 23:00 in Lagos (UTC+1, no daylight saving),
-// at least 90 minutes from any other post and at most 5 a day.
+// Random times fall between 8:00 and 19:00 in Lagos (UTC+1, no daylight saving),
+// at least 90 minutes from any other post and at most 4 a day.
 const { posts } = await gql(`query($o: OrganizationId!, $c: [ChannelId!]) {
   posts(first: 100, input: { organizationId: $o, filter: { channelIds: $c, status: [scheduled, sent] } }) { edges { node { status dueAt } } } }`, { o: organizationId, c: [x[0].id] });
 const queue = posts.edges.map((e) => e.node);
@@ -42,9 +42,9 @@ if (flag === '--random') {
   const taken = queue.filter((q) => q.dueAt).map((q) => +new Date(q.dueAt));
   const dayOf = (t) => Math.floor((t + HOUR) / DAY);
   for (let day = dayOf(Date.now()); !at; day++) {
-    if (taken.filter((t) => dayOf(t) === day).length >= 5) continue;
+    if (taken.filter((t) => dayOf(t) === day).length >= 4) continue;
     const open = day * DAY - HOUR + 8 * HOUR, free = [];
-    for (let t = open; t < open + 15 * HOUR; t += 6e4) {
+    for (let t = open; t < open + 11 * HOUR; t += 6e4) {
       if (t > Date.now() + HOUR / 2 && taken.every((u) => Math.abs(u - t) >= 1.5 * HOUR)) free.push(t);
     }
     if (free.length) at = new Date(free[Math.floor(Math.random() * free.length)]).toISOString();
