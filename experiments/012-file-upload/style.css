@@ -1,37 +1,57 @@
 :root {
-  --canvas: color-mix(in oklab, #fafafa, #1b1b1d var(--mix));
-  --tray: color-mix(in oklab, #f0f0f1, #121214 var(--mix));
-  --card: color-mix(in oklab, #ffffff, #1d1d20 var(--mix));
+  --canvas: color-mix(in oklab, #f8f8f8, #1b1b1d var(--mix));
+  --tray: color-mix(in oklab, #f0f0f1, #131315 var(--mix));
+  --card: color-mix(in oklab, #ffffff, #1c1c1e var(--mix));
+  --mid: color-mix(in oklab, #48484b, #b4b4b9 var(--mix));
+  --quiet: color-mix(in oklab, #85858a, #808086 var(--mix));
+  --line: color-mix(in oklab, rgb(0 0 0 / .09), rgb(255 255 255 / .09) var(--mix));
 }
-main { width: 330px; height: 340px; }
+main { width: 292px; height: 332px; }
+button { font-weight: 500; font-variation-settings: "ROND" 25; }
 .icon { display: block; width: 100%; height: 100%; }
-#tray { border-radius: 18px; padding: 0 4px 4px; background: var(--tray); }
-header { position: relative; height: 40px; }
-#ring, #allgood { position: absolute; left: 12px; top: 12px; width: 16px; height: 16px; }
-#ring { fill: none; stroke: color-mix(in oklab, #0a84ff 24%, var(--tray)); stroke-width: 2.2; transform: rotate(-90deg); }
-#arc { stroke: #0a84ff; stroke-linecap: round; }
-#allgood { left: 10px; top: 10px; width: 20px; height: 20px; color: #30a46c; }
-#title { position: absolute; left: 37px; top: 12px; font-size: 13.5px; font-weight: 550; color: color-mix(in oklab, var(--ink) 82%, var(--tray)); }
-#title span { position: absolute; left: 0; white-space: nowrap; }
-#speed { position: absolute; right: 42px; top: 13px; color: var(--faint); }
-#pause { position: absolute; right: 7px; top: 7px; width: 26px; height: 26px; border-radius: 8px; color: var(--soft); background: color-mix(in oklab, var(--ink) calc(var(--h) * 9%), var(--tray)); }
-#pause span { position: absolute; inset: 6.5px; }
-.file { overflow: hidden; margin: 0 -4px; padding: 0 4px; }
-.sheet { position: relative; border-radius: 14px; background: var(--card); overflow: hidden; box-shadow: 0 0 0 .5px var(--hair), 0 1px 2px rgb(0 0 0 / .06), 0 3px 6px -3px rgb(0 0 0 / .08); }
-.kind { position: absolute; left: 10px; top: 10px; width: 34px; height: 34px; padding: 7px; border-radius: 10px; color: var(--c); background: color-mix(in oklab, var(--c) 14%, var(--card)); }
-.name { position: absolute; left: 54px; top: 11px; font-size: 13.5px; font-weight: 550; font-variation-settings: "ROND" 25; white-space: nowrap; }
-.status { position: absolute; left: 54px; top: 29px; font-size: 11.5px; white-space: nowrap; color: var(--soft); }
-.chip { position: absolute; right: 10px; top: 15px; height: 24px; display: flex; align-items: center; gap: 4px; padding: 0 8px; border-radius: 8px; color: color-mix(in oklab, #0b62c4, #6cb6ff var(--mix)); background: color-mix(in oklab, #0a84ff 12%, var(--card)); }
-.ok { padding: 0 8px 0 5px; font: 500 12px "Geist", sans-serif; color: color-mix(in oklab, #1b7a4b, #5fdc9e var(--mix)); background: color-mix(in oklab, #30a46c 14%, var(--card)); }
-.ok .icon { width: 15px; height: 15px; color: #30a46c; }
-.retry { position: absolute; right: 10px; top: 13px; height: 28px; display: flex; align-items: center; gap: 5px; padding: 0 10px 0 8px; border-radius: 9px; font-size: 12.5px; color: var(--ink); background: color-mix(in oklab, var(--ink) calc(var(--h) * 4%), var(--card)); box-shadow: 0 0 0 .5px color-mix(in oklab, var(--hair), var(--ink) 10%), 0 1px 2px rgb(0 0 0 / .08); transform: scale(calc(1 - var(--p) * .04)); }
-.retry .icon { width: 13px; height: 13px; color: var(--soft); transform: rotate(calc(var(--h) * 40deg)); }
-.bar { position: absolute; left: 10px; right: 10px; top: 54px; height: 4px; border-radius: 2px; overflow: hidden; background: color-mix(in oklab, var(--ink) 8%, var(--card)); }
-.bar i { position: absolute; inset: 0; border-radius: 2px; transform-origin: 0 0; }
-.bar b { position: absolute; top: 0; left: 0; width: 60px; height: 4px; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .65), transparent); }
-#add { position: relative; display: block; width: 100%; height: 38px; border-radius: 14px; font-size: 13px; color: var(--soft); background: color-mix(in oklab, var(--card) calc(45% + var(--h) * 45%), var(--tray)); transform: scale(calc(1 - var(--p) * .015)); }
-#add:disabled { cursor: default; }
-#plus, #broom { position: absolute; left: 14px; top: 12px; width: 14px; height: 14px; }
-#broom { left: 13px; top: 11px; width: 16px; height: 16px; }
-#addtext { position: absolute; left: 38px; top: 11px; }
-#addtext span { position: absolute; left: 0; white-space: nowrap; }
+#tray { position: relative; border-radius: 15px; background: var(--tray); }
+header { position: relative; height: 35px; }
+#fold { position: absolute; inset: 0 40px 0 0; display: flex; align-items: center; padding-left: 13px; border-radius: 12px; background: none; color: var(--mid); }
+#ring { width: 14px; height: 14px; fill: none; stroke-width: 2; transform: rotate(-90deg); stroke: color-mix(in oklab, var(--state) 28%, var(--tray)); }
+#arc { stroke: var(--state); stroke-linecap: round; }
+#good { position: absolute; left: 11.5px; top: 9px; width: 17px; height: 17px; color: #30a46c; }
+#title { position: relative; height: 16px; margin-left: 8px; font-size: 13px; font-weight: 520; }
+#title span { position: absolute; left: 0; top: .8px; white-space: nowrap; }
+#count { margin-left: 6px; color: var(--quiet); }
+#caret { width: 10px; height: 10px; margin-left: 6px; color: var(--quiet); }
+#more { position: absolute; right: 7px; top: 5px; width: 26px; height: 25px; padding: 5px 5.5px; border-radius: 8px; color: var(--mid); background: color-mix(in oklab, var(--ink) calc(var(--h) * 8%), var(--tray)); }
+#body { overflow: hidden; }
+#inner { margin-top: -1px; padding: 1px 4px 4px; transform-origin: 50% 0; }
+.file { overflow: hidden; margin: -1px -4px 0; padding: 1px 4px 0; }
+.sheet { position: relative; height: 124px; border-radius: 12px; background: var(--card); box-shadow: 0 0 0 .6px var(--line), 0 1px 2px rgb(0 0 0 / .045); }
+.chips { position: absolute; left: 11px; top: 12px; display: flex; gap: 6px; }
+.chip { display: flex; align-items: center; height: 21px; gap: 5px; padding: 0 7px 0 6px; border-radius: 6px; font: 500 12px "Geist", sans-serif; color: color-mix(in oklab, color-mix(in oklab, var(--c), #000 34%), color-mix(in oklab, var(--c), #fff 26%) var(--mix)); background: color-mix(in oklab, var(--c) calc(12% + var(--d, 0) * 8%), var(--card)); }
+.chip .icon { width: 13px; height: 13px; color: color-mix(in oklab, var(--c) 62%, var(--card)); }
+.chip.num { padding: 0 7px; font: 400 11.5px "Geist Mono", monospace; color: var(--mid); background: color-mix(in oklab, var(--ink) 5.5%, var(--card)); }
+.name { position: absolute; left: 11px; top: 40.5px; font-size: 14px; font-weight: 550; font-variation-settings: "ROND" 25; white-space: nowrap; }
+.sign { position: absolute; left: 12px; top: 64px; width: 12px; height: 12px; color: var(--quiet); }
+.sign span, .act span.ic { position: absolute; inset: 0; }
+.status { position: absolute; left: 30px; right: 11px; top: 62px; height: 17px; font-size: 13px; color: var(--quiet); }
+.status span { position: absolute; left: 0; white-space: nowrap; }
+.cells { position: absolute; left: 12px; bottom: 19px; width: 73.5px; height: 8.5px; overflow: visible; }
+.pct { position: absolute; left: 95px; bottom: 15.5px; color: var(--mid); }
+.right { position: absolute; right: 11px; bottom: 11px; height: 25px; display: flex; align-items: center; }
+.time { display: flex; align-items: center; gap: 5px; margin-right: 10px; color: var(--mid); }
+.time .icon { width: 13px; height: 13px; color: var(--quiet); }
+.act { position: relative; height: 25px; border-radius: 8px; font-size: 12.5px; color: var(--mid); background: color-mix(in oklab, var(--ink) calc(var(--h) * 4% + var(--d, 0) * 3%), var(--card)); box-shadow: 0 0 0 .7px color-mix(in oklab, var(--line), var(--ink) 4%), 0 1px 1.5px rgb(0 0 0 / .05); transform: scale(calc(1 - var(--p) * .04)); }
+.act .glyph { position: absolute; left: 8px; top: 6.5px; width: 12px; height: 12px; color: var(--quiet); }
+.act .words { position: absolute; left: 25px; top: 5px; height: 15px; }
+.act .words span { position: absolute; left: 0; white-space: nowrap; }
+#add { display: flex; align-items: center; gap: 9px; width: 100%; height: 37px; padding-left: 13px; border-radius: 12px; font-size: 13px; color: var(--mid); background: color-mix(in oklab, var(--card) calc(55% + var(--h) * 45%), var(--tray)); }
+#add span { width: 11px; height: 11px; }
+#add:disabled { cursor: default; opacity: .5; }
+.puck { position: absolute; left: 0; top: 0; width: 23px; height: 23px; border-radius: 50%; background: var(--card); box-shadow: 0 0 0 2px var(--tray); }
+.puck > svg.wheel { position: absolute; inset: 0; width: 23px; height: 23px; fill: none; stroke-width: 1.5; transform: rotate(-90deg); stroke: color-mix(in oklab, var(--c) 20%, var(--card)); }
+.puck .wheel circle + circle { stroke: var(--c); stroke-linecap: round; }
+.puck .icon { position: absolute; left: 6px; top: 6px; width: 11px; height: 11px; color: var(--c); }
+#fly { position: absolute; inset: 0; pointer-events: none; }
+#menu { position: absolute; right: 7px; top: 34px; width: 148px; padding: 4px; border-radius: 11px; transform-origin: 92% 0; background: color-mix(in oklab, #fff, #242427 var(--mix)); box-shadow: 0 0 0 .6px var(--line), 0 2px 5px rgb(0 0 0 / .05), 0 12px 28px -8px rgb(0 0 0 / .2); }
+#menu button { position: relative; display: block; width: 100%; height: 28px; padding-left: 31px; border-radius: 7px; text-align: left; font-size: 13px; color: var(--ink); background: color-mix(in oklab, var(--ink) calc(var(--h) * 7%), transparent); }
+#menu button:disabled { color: var(--quiet); cursor: default; }
+#menu span { position: absolute; left: 10px; top: 7.5px; width: 13px; height: 13px; }
+#menu b { font-weight: inherit; }

@@ -8,14 +8,18 @@
 <link rel="stylesheet" href="./style.css">
 <main><section id="tray">
   <header>
-    <svg id="ring" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6"/><circle id="arc" cx="8" cy="8" r="6" pathLength="1"/></svg>
-    <span id="allgood"></span>
-    <h1 class="heading" id="title" role="status"></h1>
-    <span class="num" id="speed"></span>
-    <button id="pause"><span></span><span></span></button>
+    <button id="fold" aria-controls="body">
+      <svg id="ring" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6"/><circle id="arc" cx="8" cy="8" r="6" pathLength="1"/></svg>
+      <span id="good"></span><span id="title" class="heading" role="status"></span><span id="count" class="num"></span><span id="caret"></span>
+    </button>
+    <button id="more" aria-label="More" aria-haspopup="menu"></button>
   </header>
-  <div id="files"></div>
-  <button id="add"><span id="plus"></span><span id="broom"></span><span id="addtext"></span></button>
+  <div id="body"><div id="inner"><div id="files"></div><button id="add"><span></span>Add files</button></div></div>
+  <div id="fly" aria-hidden="true"></div>
+  <div id="menu" role="menu">
+    <button role="menuitem" id="hold"><span></span><span></span><b></b></button>
+    <button role="menuitem" id="clear"><span></span>Clear finished</button>
+  </div>
 </section></main>
 <script type="module" src="./main.js"></script>
 </html>

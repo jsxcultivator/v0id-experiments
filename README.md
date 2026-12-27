@@ -7,9 +7,9 @@ Small interface ideas, built properly. Each one is a working component you can o
 
 ### [File upload](experiments/012-file-upload)
 
-Add files, pause them, and retry the one that drops without starting over. Uploads are simulated. Icons are from [Phosphor](https://phosphoricons.com) (MIT).
+Fold it away and the files tuck into the header. Pause everything, or retry the one that drops without starting over. Uploads are simulated. Icons are from [Phosphor](https://phosphoricons.com) (MIT).
 
-<img src="experiments/012-file-upload/preview.gif" width="480" alt="A file upload tray where one file loses its connection, resumes after Retry, and every file turns green when it finishes">
+<img src="experiments/012-file-upload/preview.gif" width="480" alt="A file upload tray where one file loses its connection and resumes after Retry, then the tray folds into its header, pauses, and finishes in dark mode">
 
 ### [Frame budget](experiments/011-frame-budget)
 
