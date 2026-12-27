@@ -1,0 +1,16 @@
+main { height: 330px; }
+.alarm { height: 134px; }
+.alarm .name { top: 39px; height: 28px; font: 500 24px/28px "Geist Mono", monospace; letter-spacing: -0.05em; }
+.alarm .sign { top: 74px; }
+.alarm .status { top: 72px; }
+.alarm .cells { left: 12px; bottom: 19px; fill: var(--c); }
+.plan { height: 113px; padding-top: 7px; }
+.row { position: relative; height: 33px; }
+.row .mark { position: absolute; left: 11px; top: 9px; width: 15px; height: 15px; color: var(--c); }
+.row .what { position: absolute; left: 34px; top: 8px; height: 17px; font-size: 13.5px; font-weight: 520; }
+.row .what span { position: absolute; left: 0; white-space: nowrap; }
+.row .cells { right: 63px; top: 12.5px; fill: var(--c); }
+.row .mins { position: absolute; right: 12px; top: 9px; color: var(--mid); }
+.foot { position: relative; }
+.foot > span:first-child { width: 14px; height: 14px; }
+.foot .num { margin-left: auto; margin-right: 12px; }

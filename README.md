@@ -5,6 +5,24 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Message tone](experiments/015-message-tone)
+
+See how a reply will land before you send it, and warm it up in one click. Simple punctuation rules, no AI.
+
+<img src="experiments/015-message-tone/preview.gif" width="480" alt="Typing fine with a full stop reads as cold, three dots read as loaded, then Make it warmer rewrites the reply and it is sent">
+
+### [Morning alarm](experiments/014-morning-alarm)
+
+Every snooze takes nine minutes out of your morning, starting with the shower.
+
+<img src="experiments/014-morning-alarm/preview.gif" width="480" alt="Snoozing an alarm five times while the shower becomes deodorant, breakfast becomes a banana and the walk becomes a run">
+
+### [Animation performance](experiments/013-animation-performance)
+
+Two janky animations and the property that fixes each one. The timings are simulated to show the pattern, not measured on your machine.
+
+<img src="experiments/013-animation-performance/preview.gif" width="480" alt="Two cards charting slow frames in red, which drop to one square per frame after switching to transform and opacity">
+
 ### [File upload](experiments/012-file-upload)
 
 Fold it away and the files tuck into the header. Pause everything, or retry the one that drops without starting over. Uploads are simulated. Icons are from [Phosphor](https://phosphoricons.com) (MIT).

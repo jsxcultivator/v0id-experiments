@@ -7,7 +7,8 @@
     "test": "node scripts/test.mjs",
     "record": "node scripts/record.mjs",
     "post": "node scripts/post.mjs",
-    "assets": "node scripts/assets.mjs"
+    "assets": "node scripts/assets.mjs",
+    "replace": "node scripts/replace.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/geist": "^6.0.0",
