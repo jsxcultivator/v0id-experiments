@@ -5,11 +5,11 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
-### [Message tone](experiments/015-message-tone)
+### [Prompt builder](experiments/015-prompt-builder)
 
-See how a reply will land before you send it, and warm it up in one click. Simple punctuation rules, no AI.
+A prompt field that shows which details are missing, sketches the result as you type, then builds it. Uses keyword rules and a simulated build, no AI.
 
-<img src="experiments/015-message-tone/preview.gif" width="480" alt="Typing fine with a full stop reads as cold, three dots read as loaded, then Make it warmer rewrites the reply and it is sent">
+<img src="experiments/015-prompt-builder/preview.gif" width="480" alt="Typing a prompt for a pricing page while a preview sketches each detail, then building the finished page">
 
 ### [Morning alarm](experiments/014-morning-alarm)
 

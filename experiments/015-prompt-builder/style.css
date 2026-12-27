@@ -8,8 +8,9 @@ main { height: 270px; }
 .draft .status { top: 74px; }
 .draft .cells { left: 12px; bottom: 19px; fill: var(--c); }
 #field { position: absolute; left: 11px; right: 11px; top: 41px; height: 25px; overflow: hidden; cursor: text; }
-#reply, #measure { font: 550 18px/25px "Allo", sans-serif; font-variation-settings: "ROND" 25; letter-spacing: -0.01em; white-space: pre; color: var(--ink); }
+#reply, #measure { font: 550 15px/25px "Allo", sans-serif; font-variation-settings: "ROND" 25; letter-spacing: -0.01em; white-space: pre; color: var(--ink); }
 #reply { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; outline: 0; background: none; caret-color: transparent; user-select: text; -webkit-user-select: text; }
 #reply::placeholder { color: color-mix(in oklab, var(--quiet) 70%, var(--card)); }
 #measure { position: absolute; left: 0; top: 0; visibility: hidden; }
-#cursor { position: absolute; left: 0; top: 3px; width: 1.6px; height: 19px; border-radius: 1px; background: #0a84ff; pointer-events: none; }
+#cursor { position: absolute; left: 0; top: 4px; width: 1.6px; height: 17px; border-radius: 1px; background: #0a84ff; pointer-events: none; }
+.preview { position: absolute; right: 11px; top: 11px; width: 78px; height: 69px; border-radius: 8px; overflow: visible; background: color-mix(in oklab, var(--ink) 3.5%, var(--card)); box-shadow: inset 0 0 0 .7px var(--line); }
