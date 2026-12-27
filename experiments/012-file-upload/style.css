@@ -1,0 +1,37 @@
+:root {
+  --canvas: color-mix(in oklab, #fafafa, #1b1b1d var(--mix));
+  --tray: color-mix(in oklab, #f0f0f1, #121214 var(--mix));
+  --card: color-mix(in oklab, #ffffff, #1d1d20 var(--mix));
+}
+main { width: 330px; height: 340px; }
+.icon { display: block; width: 100%; height: 100%; }
+#tray { border-radius: 18px; padding: 0 4px 4px; background: var(--tray); }
+header { position: relative; height: 40px; }
+#ring, #allgood { position: absolute; left: 12px; top: 12px; width: 16px; height: 16px; }
+#ring { fill: none; stroke: color-mix(in oklab, #0a84ff 24%, var(--tray)); stroke-width: 2.2; transform: rotate(-90deg); }
+#arc { stroke: #0a84ff; stroke-linecap: round; }
+#allgood { left: 10px; top: 10px; width: 20px; height: 20px; color: #30a46c; }
+#title { position: absolute; left: 37px; top: 12px; font-size: 13.5px; font-weight: 550; color: color-mix(in oklab, var(--ink) 82%, var(--tray)); }
+#title span { position: absolute; left: 0; white-space: nowrap; }
+#speed { position: absolute; right: 42px; top: 13px; color: var(--faint); }
+#pause { position: absolute; right: 7px; top: 7px; width: 26px; height: 26px; border-radius: 8px; color: var(--soft); background: color-mix(in oklab, var(--ink) calc(var(--h) * 9%), var(--tray)); }
+#pause span { position: absolute; inset: 6.5px; }
+.file { overflow: hidden; margin: 0 -4px; padding: 0 4px; }
+.sheet { position: relative; border-radius: 14px; background: var(--card); overflow: hidden; box-shadow: 0 0 0 .5px var(--hair), 0 1px 2px rgb(0 0 0 / .06), 0 3px 6px -3px rgb(0 0 0 / .08); }
+.kind { position: absolute; left: 10px; top: 10px; width: 34px; height: 34px; padding: 7px; border-radius: 10px; color: var(--c); background: color-mix(in oklab, var(--c) 14%, var(--card)); }
+.name { position: absolute; left: 54px; top: 11px; font-size: 13.5px; font-weight: 550; font-variation-settings: "ROND" 25; white-space: nowrap; }
+.status { position: absolute; left: 54px; top: 29px; font-size: 11.5px; white-space: nowrap; color: var(--soft); }
+.chip { position: absolute; right: 10px; top: 15px; height: 24px; display: flex; align-items: center; gap: 4px; padding: 0 8px; border-radius: 8px; color: color-mix(in oklab, #0b62c4, #6cb6ff var(--mix)); background: color-mix(in oklab, #0a84ff 12%, var(--card)); }
+.ok { padding: 0 8px 0 5px; font: 500 12px "Geist", sans-serif; color: color-mix(in oklab, #1b7a4b, #5fdc9e var(--mix)); background: color-mix(in oklab, #30a46c 14%, var(--card)); }
+.ok .icon { width: 15px; height: 15px; color: #30a46c; }
+.retry { position: absolute; right: 10px; top: 13px; height: 28px; display: flex; align-items: center; gap: 5px; padding: 0 10px 0 8px; border-radius: 9px; font-size: 12.5px; color: var(--ink); background: color-mix(in oklab, var(--ink) calc(var(--h) * 4%), var(--card)); box-shadow: 0 0 0 .5px color-mix(in oklab, var(--hair), var(--ink) 10%), 0 1px 2px rgb(0 0 0 / .08); transform: scale(calc(1 - var(--p) * .04)); }
+.retry .icon { width: 13px; height: 13px; color: var(--soft); transform: rotate(calc(var(--h) * 40deg)); }
+.bar { position: absolute; left: 10px; right: 10px; top: 54px; height: 4px; border-radius: 2px; overflow: hidden; background: color-mix(in oklab, var(--ink) 8%, var(--card)); }
+.bar i { position: absolute; inset: 0; border-radius: 2px; transform-origin: 0 0; }
+.bar b { position: absolute; top: 0; left: 0; width: 60px; height: 4px; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .65), transparent); }
+#add { position: relative; display: block; width: 100%; height: 38px; border-radius: 14px; font-size: 13px; color: var(--soft); background: color-mix(in oklab, var(--card) calc(45% + var(--h) * 45%), var(--tray)); transform: scale(calc(1 - var(--p) * .015)); }
+#add:disabled { cursor: default; }
+#plus, #broom { position: absolute; left: 14px; top: 12px; width: 14px; height: 14px; }
+#broom { left: 13px; top: 11px; width: 16px; height: 16px; }
+#addtext { position: absolute; left: 38px; top: 11px; }
+#addtext span { position: absolute; left: 0; white-space: nowrap; }

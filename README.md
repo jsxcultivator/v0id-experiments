@@ -5,6 +5,12 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [File upload](experiments/012-file-upload)
+
+Add files, pause them, and retry the one that drops without starting over. Uploads are simulated. Icons are from [Phosphor](https://phosphoricons.com) (MIT).
+
+<img src="experiments/012-file-upload/preview.gif" width="480" alt="A file upload tray where one file loses its connection, resumes after Retry, and every file turns green when it finishes">
+
 ### [Frame budget](experiments/011-frame-budget)
 
 Why animating `left` drops frames and `transform` doesn't. The timings are simulated to show the pattern, not measured on your machine.
