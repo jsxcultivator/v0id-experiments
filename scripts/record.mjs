@@ -53,6 +53,8 @@ await film({
   down: () => { pressed = true; return page.mouse.down(); },
   up: () => { pressed = false; return page.mouse.up(); },
   key: (k) => page.keyboard.press(k),
+  // Sent as a plain event, so the browser doesn't switch to showing keyboard focus rings.
+  theme: () => page.evaluate(() => { dispatchEvent(new KeyboardEvent('keydown', { key: 'd' })); }),
 });
 console.log('end state', JSON.stringify(await page.evaluate(() => window.demo.state())));
 await browser.close();

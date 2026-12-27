@@ -1,0 +1,24 @@
+/* A small tool card: 13px type, hairlines, tints only on data. --d goes from 0 (light) to 1 (dark). */
+:root {
+  --mix: calc(var(--d, 0) * 100%);
+  --canvas: color-mix(in oklab, #f7f7f7, #1b1b1d var(--mix));
+  --card: color-mix(in oklab, #ffffff, #0f0f11 var(--mix));
+  --ink: color-mix(in oklab, #1f1f1f, #f1f1f2 var(--mix));
+  --soft: color-mix(in oklab, #636363, #a2a2a8 var(--mix));
+  --faint: color-mix(in oklab, #8f8f8f, #6f6f76 var(--mix));
+  --fill: color-mix(in oklab, #f2f2f2, #232326 var(--mix));
+  --hair: color-mix(in oklab, rgb(0 0 0 / .08), rgb(255 255 255 / .11) var(--mix));
+}
+body { background: var(--canvas); color: var(--ink); font-size: 13px; }
+main { width: 360px; }
+@media (min-width: 461px) { main { zoom: 1.15; } }
+.card { position: relative; overflow: hidden; border-radius: 16px; background: var(--card); box-shadow: 0 0 0 .5px var(--hair), 0 1px 2px rgb(0 0 0 / .05), 0 10px 28px -14px rgb(0 0 0 / .16); }
+.top { position: relative; height: 52px; }
+.tile { position: absolute; left: 14px; top: 13px; width: 26px; height: 26px; border-radius: 8px; }
+.tile svg { position: absolute; inset: 5px; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.title { position: absolute; left: 50px; top: 18px; height: 16px; font-size: 13.5px; font-weight: 550; font-variation-settings: "ROND" 25; letter-spacing: -0.005em; }
+.title span { position: absolute; left: 0; white-space: nowrap; }
+.small { height: 26px; padding: 0 10px; border-radius: 8px; font-size: 12.5px; background: var(--ink); color: var(--card); }
+.num { font-size: 12px; }
+canvas { display: block; }
+:focus-visible { outline-color: var(--ink); }

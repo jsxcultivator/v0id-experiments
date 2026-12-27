@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the bad commit</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="./style.css">
+<main><section class="card" id="card">
+  <div class="top">
+    <div class="tile" id="tile"><svg viewBox="0 0 16 16" aria-hidden="true"><g id="bad"><path d="M8 2.2 14 13H2z"/><path d="M8 6.6v2.8M8 11.3v.01"/></g><path id="good" d="m3.5 8.4 3 3 6-6.6"/></svg></div>
+    <h1 class="heading title" id="title" role="status"></h1>
+    <span class="num" id="left"></span>
+    <button class="small" id="find">Find it</button>
+    <button class="small" id="again">Undo</button>
+  </div>
+  <div id="body">
+    <canvas id="chart" aria-hidden="true"></canvas>
+    <ol id="steps"></ol>
+    <div id="found"><b class="heading">Round prices down</b><span class="num">Fri 4:58 PM</span><button class="small" id="revert">Revert</button></div>
+  </div>
+  <div id="tip" aria-hidden="true"></div>
+</section></main>
+<script type="module" src="./main.js"></script>
+</html>

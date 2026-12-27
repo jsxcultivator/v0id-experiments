@@ -5,6 +5,18 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Frame budget](experiments/011-frame-budget)
+
+Why animating `left` drops frames and `transform` doesn't. The timings are simulated to show the pattern, not measured on your machine.
+
+<img src="experiments/011-frame-budget/preview.gif" width="480" alt="A live chart of frame times going over the 16.7 ms line, then dropping well under it after switching from left to transform">
+
+### [Find the bad commit](experiments/010-bisect)
+
+Sixty-four commits, six tests. A binary search you can follow row by row.
+
+<img src="experiments/010-bisect/preview.gif" width="480" alt="A card testing commits, halving the suspects each time until it finds the one that broke checkout, then reverting it">
+
 ### [On my way](experiments/009-on-my-way)
 
 Everyone says they're five minutes away. Open a card to see what they're really doing.
