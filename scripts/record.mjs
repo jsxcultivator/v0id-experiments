@@ -9,9 +9,9 @@ import { serve } from './serve.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const name = process.argv[2];
 if (!name) throw new Error('Which experiment? e.g. npm run record -- 001-tape-undo');
-const dir = join(root, 'experiments', name), frames = join(root, '.frames');
+const dir = join(root, 'experiments', name), frames = join(root, '.frames', name);
 rmSync(frames, { recursive: true, force: true });
-mkdirSync(frames);
+mkdirSync(frames, { recursive: true });
 
 const server = await serve(0);
 const browser = await chromium.launch({ channel: 'chrome' });
@@ -52,6 +52,7 @@ await film({
   center: (sel) => page.locator(sel).evaluate((el) => { const r = el.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; }),
   down: () => { pressed = true; return page.mouse.down(); },
   up: () => { pressed = false; return page.mouse.up(); },
+  key: (k) => page.keyboard.press(k),
 });
 console.log('end state', JSON.stringify(await page.evaluate(() => window.demo.state())));
 await browser.close();

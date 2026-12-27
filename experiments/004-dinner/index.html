@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dinner, all at once</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="./style.css">
+<main>
+  <section id="card">
+    <button id="head" aria-expanded="true" aria-controls="body">
+      <svg id="pot" viewBox="0 0 64 60" aria-hidden="true">
+        <g id="steam" fill="none" stroke="#b9b9b9" stroke-width="3" stroke-linecap="round"><path/><path/><path/></g>
+        <g id="lid" fill="#202020"><rect x="28" y="9" width="8" height="6" rx="3"/><rect x="9" y="13" width="46" height="7" rx="3.5"/></g>
+        <path fill="#202020" d="M11 23h42v22a12 12 0 0 1-12 12H23a12 12 0 0 1-12-12z"/><rect x="3" y="28" width="58" height="7" rx="3.5" fill="#202020"/>
+        <g id="face" transform="translate(12.5 20) scale(.75)"></g>
+      </svg>
+      <span id="text"><span id="title" class="heading">Dinner <span></span><b></b><span></span></span><small id="next"></small></span>
+      <svg id="chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#838383" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8l4.5 4.5L14.5 8"/></svg>
+    </button>
+    <div id="body"><div id="inner">
+      <div id="names"></div>
+      <div id="time"><div id="lanes"></div><div id="finish"><span class="num"></span></div><i id="now"></i></div>
+    </div></div>
+  </section>
+</main>
+<script type="module" src="./main.js"></script>
+</html>

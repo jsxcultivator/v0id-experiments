@@ -1,0 +1,10 @@
+main { width: 400px; }
+header { position: relative; height: 84px; }
+#name { position: absolute; inset: 0 0 auto; height: 32px; font-size: 26px; }
+#name span, #verdict span { position: absolute; inset: 0; display: grid; place-items: center; white-space: nowrap; }
+#verdict { position: absolute; left: 50%; top: 44px; width: 112px; height: 30px; margin-left: -56px; border-radius: 15px; font: 550 14px "Allo", sans-serif; font-variation-settings: "ROND" 32; }
+#stack { position: relative; isolation: isolate; height: 290px; }
+#plate { position: absolute; left: 40px; right: 40px; bottom: 0; height: 12px; border-radius: 4px 4px 12px 12px; background: #dedede; }
+.layer { position: absolute; left: 50%; top: 0; width: 260px; margin-left: -130px; cursor: grab; touch-action: none; border-radius: 14px; }
+.layer:active { cursor: grabbing; }
+.layer svg { display: block; width: 100%; height: 100%; overflow: visible; }

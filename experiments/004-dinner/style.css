@@ -1,0 +1,35 @@
+main { width: 440px; height: 344px; }
+#card {
+  overflow: hidden; border-radius: 28px; background: #fff;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / .05), 0 1px 2px -1px rgb(0 0 0 / .06), 0 8px 24px -8px rgb(0 0 0 / .08);
+}
+#head { display: flex; align-items: center; gap: 14px; width: 100%; height: 88px; padding: 0 22px 0 18px; background: none; color: inherit; text-align: left; border-radius: 28px; }
+#head:focus-visible { outline-offset: -4px; }
+#pot { width: 56px; height: 52px; overflow: visible; }
+#text { position: relative; flex: 1; height: 46px; }
+#title { position: absolute; left: 0; top: 0; font-size: 21px; white-space: pre; }
+#title b { font-weight: inherit; }
+#next { position: absolute; left: 0; top: 28px; color: #838383; font: 400 14px/1.2 "Geist", sans-serif; }
+#next span { position: absolute; left: 0; white-space: nowrap; }
+#body { overflow: hidden; }
+#inner { position: relative; height: 256px; }
+#names { position: absolute; left: 22px; top: 44px; }
+.name { height: 62px; padding-top: 11px; }
+.name b { display: block; font-size: 16px; }
+.name small { display: block; margin-top: 4px; color: #838383; font-size: 13px; white-space: nowrap; }
+#time {
+  position: absolute; left: 106px; right: 0; top: 0; bottom: 0; overflow: hidden;
+  -webkit-mask: linear-gradient(90deg, #0000, #000 36px, #000 calc(100% - 12px), #0000); mask: linear-gradient(90deg, #0000, #000 36px, #000 calc(100% - 12px), #0000);
+}
+#lanes { position: absolute; inset: 44px 0 0; }
+.lane { position: relative; height: 62px; cursor: grab; touch-action: none; outline-offset: -3px; border-radius: 12px; }
+.lane:active { cursor: grabbing; }
+.lane i { position: absolute; left: 0; top: 50%; width: 5px; border-radius: 2.5px; }
+#finish { position: absolute; left: 0; top: 10px; bottom: 22px; width: 0; pointer-events: none; }
+#finish::before { content: ""; position: absolute; left: -1px; top: 26px; bottom: 0; border-left: 2px dotted color-mix(in oklab, #c8c8c8, #30a46c calc(var(--ready) * 100%)); }
+#finish span {
+  position: absolute; left: 0; top: 0; transform: translateX(-50%); padding: 4px 8px; border-radius: 8px; font-size: 13px; white-space: nowrap;
+  color: #fff; background: color-mix(in oklab, #202020, #218358 calc(var(--ready) * 100%));
+}
+#now { position: absolute; left: 99px; top: 40px; bottom: 22px; width: 2px; border-radius: 2px; background: #202020; pointer-events: none; }
+#now::before { content: ""; position: absolute; left: -3px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #202020; }

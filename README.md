@@ -5,6 +5,30 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Still a sandwich?](experiments/007-sandwich)
+
+Restack the layers and find out what you've made. The bread has opinions.
+
+<img src="experiments/007-sandwich/preview.gif" width="480" alt="Dragging cheese and bread around a sandwich while its name changes from sandwich to open sandwich, bread sandwich and salad with a hat">
+
+### [Watch your tone](experiments/006-tone)
+
+The same word, with different punctuation. Type your own and see how it lands.
+
+<img src="experiments/006-tone/preview.gif" width="480" alt="Typing fine with a full stop, dots, exclamation marks and a smile, while the bubble, the letters and the other person's face change">
+
+### [Five more minutes](experiments/005-snooze)
+
+Hold to snooze. Your shower goes first, then breakfast.
+
+<img src="experiments/005-snooze/preview.gif" width="480" alt="Holding a snooze button while sleep grows and squeezes a shower into deodorant, breakfast into a banana and a walk into a run">
+
+### [Dinner, all at once](experiments/004-dinner)
+
+Move one dish and the others follow, so everything is ready together.
+
+<img src="experiments/004-dinner/preview.gif" width="480" alt="Dragging rice later on a cooking timeline while chicken and sauce move with it, then all three finishing at the same moment">
+
 ### [Split the bill](experiments/002-split-bill)
 
 Drag to change who pays what. Everyone has feelings about it.

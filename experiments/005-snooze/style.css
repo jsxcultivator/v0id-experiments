@@ -1,0 +1,17 @@
+main { width: 360px; }
+#day { position: relative; height: 330px; }
+.block { position: absolute; left: 0; right: 0; top: 0; border-radius: 18px; background: var(--tint); color: var(--ink); overflow: hidden; }
+.block .words { position: absolute; left: 18px; top: 0; height: 100%; width: 200px; }
+.block .words span { position: absolute; inset: 0; display: flex; align-items: center; font-size: 16px; white-space: nowrap; }
+.block time { position: absolute; right: 18px; top: 0; height: 100%; display: flex; align-items: center; font-size: 14px; }
+.sleep .words { left: 78px; }
+.sleep .words span { font-size: 18px; }
+.sleep time { font-size: 26px; letter-spacing: -0.05em; }
+.sleep svg { position: absolute; left: 14px; top: 50%; width: 50px; height: 50px; margin-top: -25px; overflow: visible; }
+.sleep b { position: absolute; left: 54px; top: 50%; font-size: 14px; }
+#bus { display: flex; justify-content: space-between; padding: 14px 18px 20px; font-size: 14px; color: #6f6f6f; }
+#actions { position: relative; height: 48px; }
+#actions button { position: absolute; top: 0; height: 48px; border-radius: 24px; touch-action: none; }
+#snooze { left: 0; color: #fff; overflow: hidden; }
+#snooze span { position: absolute; inset: 0; display: grid; place-items: center; white-space: nowrap; }
+#undo { right: 0; width: 88px; background: #fff; color: #202020; box-shadow: 0 0 0 1px rgb(0 0 0 / .06), 0 1px 2px -1px rgb(0 0 0 / .06), 0 2px 4px rgb(0 0 0 / .04); }
