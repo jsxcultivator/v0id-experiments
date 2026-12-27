@@ -13,6 +13,7 @@ let at = time;
 if (!/^[\w-]+$/.test(name ?? '') || !text) throw new Error('Needs an experiment name and a caption');
 if (flag && flag !== '--random' && !(flag === '--at' && new Date(at) > new Date())) throw new Error('Use --random, or --at with a future ISO time');
 if (text.includes('#') || text.trim().split(/\s+/).length > 5) throw new Error('Captions are 5 words at most, no hashtags');
+if (text !== text.toLowerCase()) throw new Error('Captions are all lowercase');
 process.loadEnvFile(fileURLToPath(new URL('.env', root)));
 const auth = { Authorization: `Bearer ${process.env.BUFFER_API_KEY}` };
 

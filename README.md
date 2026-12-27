@@ -5,6 +5,18 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [On my way](experiments/009-on-my-way)
+
+Everyone says they're five minutes away. Open a card to see what they're really doing.
+
+<img src="experiments/009-on-my-way/preview.gif" width="480" alt="Opening cards for three friends who all say they are five minutes away, showing one still in the shower, one changing outfits and one asleep">
+
+### [Get me home](experiments/008-battery)
+
+Nine percent left. Switch apps off and the same charge gets flatter and lasts longer.
+
+<img src="experiments/008-battery/preview.gif" width="480" alt="Switching off videos and the screen so a stack of battery use stretches out until it reaches a house">
+
 ### [Still a sandwich?](experiments/007-sandwich)
 
 Restack the layers and find out what you've made. The bread has opinions.

@@ -1,0 +1,9 @@
+main { width: 440px; }
+header { display: flex; align-items: center; gap: 14px; height: 52px; }
+header svg { width: 52px; height: 52px; overflow: visible; }
+#says { position: relative; flex: 1; height: 30px; font-size: 24px; }
+#says span { position: absolute; left: 0; top: 0; white-space: nowrap; }
+#percent { font-size: 24px; letter-spacing: -0.06em; }
+#chart { display: block; width: 440px; height: 264px; margin: 10px 0 18px; }
+#apps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+#apps button { height: 48px; border-radius: 16px; font-size: 15px; transform: scale(calc(1 - var(--press) * .04)); }
