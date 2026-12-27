@@ -32,6 +32,12 @@ export default async function test({ open, assert }) {
   assert.equal((await state()).height, 35);
   const bar = await p.locator('#tray').boundingBox(), pucks = await p.locator('.puck').evaluateAll((all) => all.map((e) => e.getBoundingClientRect().toJSON()));
   assert.ok(pucks.every((k) => k.x > bar.x + bar.width / 2 && k.y >= bar.y && k.bottom <= bar.y + bar.height), 'icons land in the header');
+  p = await open();
+  const dark = () => p.evaluate(() => +document.documentElement.style.getPropertyValue('--d'));
+  await button('Switch to dark mode').click(); await skip(0.5);
+  assert.equal(await dark(), 1);
+  await button('Switch to light mode').focus(); await p.keyboard.press('Enter'); await skip(0.5);
+  assert.equal(await dark(), 0);
   p = await open({ reducedMotion: 'reduce' });
   await p.getByRole('textbox').fill('pricing, 3 plans'); await p.waitForTimeout(80);
   assert.ok(Math.abs((await state()).score - 0.5) < 0.01);

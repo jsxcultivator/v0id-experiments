@@ -1,4 +1,4 @@
-export default async function film({ wait, moveTo, center, down, up, theme }) {
+export default async function film({ wait, moveTo, center, down, up }) {
   const click = async () => { await down(); await wait(0.09); await up(); };
   const press = async (sel, travel, hold, dx = 0, dy = 0) => {
     const c = await center(sel);
@@ -15,7 +15,8 @@ export default async function film({ wait, moveTo, center, down, up, theme }) {
   await wait(0.9);
   await click();
   await wait(0.6);
-  await theme(); await wait(0.6);
+  await press('#theme', 0.6, 0.3, 4, 6);
+  await wait(0.7);
   await press('.act >> nth=1', 0.8, 0.25, 26, 9);
   await wait(0.2);
   await moveTo({ x: 488, y: 330 }, 0.6);
