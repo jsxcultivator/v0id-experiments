@@ -5,6 +5,30 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Notification settings](experiments/019-notification-settings)
+
+Drag across the switches to change several at once, and see how many alerts a day you'd get. Volumes are sample data.
+
+<img src="experiments/019-notification-settings/preview.gif" width="480" alt="Dragging down the email column and across the deploys row to switch them off, while a chart of daily alerts shrinks from 64 to 22">
+
+### [Command menu](experiments/018-command-menu)
+
+Commands read like a sentence. Each answer becomes a chip, and Backspace takes you back a step.
+
+<img src="experiments/018-command-menu/preview.gif" width="480" alt="Typing to assign an issue to a teammate with the keyboard, then changing the status of another issue with the pointer in dark mode">
+
+### [Gradual rollout](experiments/017-rollout)
+
+Drag a new version out to more traffic, and roll back when errors pass the limit. The traffic is simulated.
+
+<img src="experiments/017-rollout/preview.gif" width="480" alt="Dragging a release to 60 percent of traffic until squares turn red, rolling back, then taking the fixed version to everyone">
+
+### [Date range picker](experiments/016-date-range)
+
+Drag across the days or pull either end, with the total and chart following along. Order counts are sample data.
+
+<img src="experiments/016-date-range/preview.gif" width="480" alt="Dragging across a December calendar to pick a range, pulling its end back, then choosing the last 7 and 14 days">
+
 ### [Prompt builder](experiments/015-prompt-builder)
 
 A prompt field that shows which details are missing, sketches the result as you type, then builds it. Uses keyword rules and a simulated build, no AI.

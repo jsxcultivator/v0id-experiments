@@ -1,0 +1,17 @@
+main { height: 361px; }
+.load { height: 132px; }
+.tone { display: block; height: 21px; padding: 0; }
+.tone .glyph { left: 6px; width: 13px; height: 13px; margin-top: -6.5px; color: color-mix(in oklab, var(--c) 62%, var(--card)); }
+.tone .words { left: 24px; }
+.load .cells { left: 11px; bottom: 13px; }
+.matrix { height: 185px; }
+.heads { position: absolute; right: 9px; top: 8px; display: flex; }
+.heads button { width: 50px; height: 25px; border-radius: 8px; font-size: 12.5px; color: var(--mid); background: color-mix(in oklab, var(--ink) calc(var(--h) * 6%), var(--card)); transform: scale(calc(1 - var(--p) * .05)); }
+.line { position: absolute; left: 0; right: 0; height: 36px; }
+.line .who { position: absolute; left: 5px; top: 3px; width: 116px; height: 30px; border-radius: 9px; text-align: left; font: 400 13px/30px "Geist", sans-serif; color: var(--ink); background: color-mix(in oklab, var(--ink) calc(var(--h) * 5%), var(--card)); }
+.line .who span { position: absolute; left: 8px; top: 8.5px; width: 13px; height: 13px; color: var(--quiet); }
+.line .who b { position: absolute; top: 0; left: 28px; font-weight: 400; }
+.cell { position: absolute; top: 0; width: 50px; height: 36px; padding: 0; background: none; touch-action: none; }
+.cell i { position: absolute; left: 4px; right: 4px; top: 4px; bottom: 4px; border-radius: 8px; background: color-mix(in oklab, color-mix(in oklab, var(--ink) calc(5% + var(--o) * 4%), var(--card)), color-mix(in oklab, var(--c) calc(20% + var(--o) * 7% + var(--d, 0) * 8%), var(--card)) calc(var(--on) * 100%)); }
+.cell svg { position: absolute; left: 18.5px; top: 11.5px; width: 13px; height: 13px; fill: none; stroke: var(--c); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cell:focus-visible { outline-offset: -2px; border-radius: 10px; }

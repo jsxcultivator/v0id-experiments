@@ -1,0 +1,18 @@
+main { height: 336px; }
+.release { height: 212px; --c: #8e4ec6; }
+.tone { display: block; height: 21px; padding: 0; }
+.tone .glyph { left: 6px; width: 13px; height: 13px; margin-top: -6.5px; color: color-mix(in oklab, var(--c) 62%, var(--card)); }
+.tone .words { left: 24px; }
+#field { position: absolute; left: 11px; top: 92px; width: 262px; height: 66px; touch-action: none; cursor: ew-resize; border-radius: 4px; }
+#field svg { position: absolute; inset: 0; overflow: visible; }
+#field:focus-visible { outline-offset: 5px; }
+#grip { position: absolute; left: -9px; top: -5px; width: 18px; height: 76px; }
+#grip i { position: absolute; left: 7.5px; top: 0; width: 3px; height: 76px; border-radius: 2px; background: var(--ink); box-shadow: 0 0 0 1px var(--card); }
+.release .figure { left: 11px; }
+.release .figure b { font-weight: 400; color: var(--quiet); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+.pair .sheet { height: 78px; margin: 0; }
+.head { position: absolute; left: 11px; top: 11px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--quiet); }
+.head span { width: 12px; height: 12px; }
+.big { position: absolute; left: 11px; top: 30px; font-size: 14px; }
+.trace { position: absolute; left: 11px; bottom: 11px; width: 118px; height: 18px; }
