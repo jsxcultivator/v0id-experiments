@@ -1,0 +1,29 @@
+main { height: 338px; }
+.slot { position: relative; }
+.key { overflow: hidden; margin: 0; }
+.key .head { position: absolute; left: 0; right: 0; top: 0; width: 100%; height: 40px; text-align: left; border-radius: 12px; color: var(--ink); background: color-mix(in oklab, var(--ink) calc(var(--h) * (1 - var(--o)) * 3.5%), var(--card)); }
+.key .mark { position: absolute; left: 9px; top: 9px; width: 22px; height: 22px; padding: 4.5px; border-radius: 7px; color: color-mix(in oklab, var(--quiet), var(--c) calc(var(--o) * 100%)); background: color-mix(in oklab, color-mix(in oklab, var(--ink) 5%, var(--card)), color-mix(in oklab, var(--c) 16%, var(--card)) calc(var(--o) * 100%)); }
+.key .head b { position: absolute; left: 40px; top: 11.5px; font-size: 13.5px; font-weight: 540; font-variation-settings: "ROND" 25; }
+.key .head .chip { position: absolute; right: 9px; top: 9.5px; padding: 0 7px; }
+.more { position: absolute; left: 0; right: 0; top: 40px; height: 126px; }
+.secret { position: absolute; left: 9px; right: 9px; top: 2px; height: 31px; border-radius: 8px; background: color-mix(in oklab, var(--ink) 4%, var(--card)); }
+.secret code { position: absolute; left: 9px; top: 0; line-height: 31px; font-size: 11.6px; color: var(--mid); white-space: pre; }
+.secret button { position: absolute; top: 3px; width: 25px; height: 25px; padding: 0; border-radius: 6px; color: color-mix(in oklab, var(--mid), #30a46c calc(var(--ok, 0) * 100%)); background: color-mix(in oklab, var(--ink) calc(4% + var(--h) * 7%), var(--card)); transform: scale(calc(1 - var(--p) * .06)); }
+.secret button span { position: absolute; left: 6px; top: 6px; width: 13px; height: 13px; }
+.secret .see { right: 29px; }
+.secret .copy { right: 3px; }
+.days { position: absolute; left: 11px; top: 45px; width: 262px; height: 34px; }
+.more .sign { left: 12px; top: 97px; }
+.more .status { left: 30px; top: 95px; right: 125px; }
+.revoke { position: absolute; right: 9px; bottom: 9px; width: 110px; height: 27px; padding: 0; border-radius: 8px; font-size: 12.5px; touch-action: pan-y; background: none; }
+.revoke > span { position: absolute; inset: 0; border-radius: 8px; }
+.revoke .under { color: color-mix(in oklab, var(--mid), color-mix(in oklab, #ce2c31, #ff8589 var(--mix)) calc(max(var(--h), var(--w)) * 100%)); background: color-mix(in oklab, var(--card), color-mix(in oklab, #ffdbdc, #4a1d20 var(--mix)) calc(max(var(--h), var(--w)) * 100%)); box-shadow: 0 0 0 .7px color-mix(in oklab, color-mix(in oklab, var(--line), var(--ink) 4%), transparent calc(max(var(--h), var(--w)) * 100%)), 0 1px 1.5px rgb(0 0 0 / .05); }
+.revoke .over { color: #fff; background: #e5484d; }
+.revoke .over > span { position: absolute; inset: 0; }
+.revoke .under > span, .revoke .over > span > span { position: absolute; inset: 0; line-height: 27px; text-align: center; white-space: nowrap; }
+.foot:disabled { color: var(--quiet); cursor: default; }
+#live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#sure { margin: auto; padding: 16px; border: 0; border-radius: 12px; color: var(--ink); background: var(--card); box-shadow: 0 0 0 .6px var(--line), 0 12px 28px -8px rgb(0 0 0 / .3); }
+#sure p { margin-bottom: 12px; }
+#sure button { height: 27px; padding: 0 12px; margin-right: 6px; border-radius: 8px; font-size: 12.5px; color: var(--ink); background: color-mix(in oklab, var(--ink) 7%, var(--card)); }
+#sure button[value=yes] { color: #fff; background: #e5484d; }

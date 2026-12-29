@@ -1,0 +1,31 @@
+main { width: 352px; height: 412px; }
+.grid { overflow: hidden; margin: 0; }
+#slot { position: absolute; left: 8px; right: 8px; top: 8px; height: 30px; border-radius: 9px; background: color-mix(in oklab, color-mix(in oklab, var(--ink) calc(3% * var(--g)), var(--card)), color-mix(in oklab, #0a84ff 13%, var(--card)) calc(var(--a) * 100%)); }
+#slot > svg { position: absolute; inset: 0; width: 328px; height: 30px; fill: none; }
+#slot rect { stroke: color-mix(in oklab, color-mix(in oklab, var(--ink) 17%, var(--card)), #0a84ff calc(var(--r) * 100%)); stroke-width: 1.1; stroke-dasharray: 4 3.5; stroke-linecap: round; opacity: calc(1 - var(--g) * (1 - var(--r))); }
+#by { position: absolute; left: 4px; top: 4px; height: 22px; border-radius: 6px; font: 400 12.5px "Geist", sans-serif; color: color-mix(in oklab, color-mix(in oklab, var(--quiet), #0a84ff calc(var(--r) * 80%)), var(--ink) calc(var(--g) * 100%)); background: color-mix(in oklab, transparent, var(--card) calc(var(--g) * 100%)); box-shadow: 0 0 0 .7px color-mix(in oklab, transparent, var(--line) calc(var(--g) * 100%)), 0 1px 1.5px rgb(0 0 0 / calc(var(--g) * .06)); }
+#by .glyph { color: var(--quiet); }
+#clear { position: absolute; right: 4px; top: 4px; width: 22px; height: 22px; padding: 5.5px; border-radius: 6px; color: var(--quiet); background: color-mix(in oklab, var(--ink) calc(3% + var(--h) * 7%), var(--card)); }
+#heads { position: absolute; left: 0; right: 0; top: 43px; height: 26px; }
+.col { position: absolute; left: 0; top: 0; height: 24px; padding: 0 20px 0 8px; border-radius: 7px; font: 400 12px/24px "Geist", sans-serif; touch-action: none; color: color-mix(in oklab, var(--quiet), var(--ink) calc(max(var(--s), var(--h) * .6) * 100%)); background: color-mix(in oklab, var(--ink) calc(var(--h) * 5%), var(--card)); }
+.col span { position: absolute; right: 6px; top: 7px; width: 10px; height: 10px; opacity: var(--s); }
+.col[data-key=amount] { padding: 0 8px 0 20px; }
+.col[data-key=amount] span { right: auto; left: 6px; }
+.col[data-key=status], .col[data-key=owner] { cursor: grab; }
+#rows { position: absolute; left: 0; right: 0; top: 72px; }
+.row { position: absolute; left: 5px; right: 5px; top: 0; height: 29px; border-radius: 8px; background: color-mix(in oklab, var(--ink) calc(var(--h) * 4%), transparent); }
+.row > * { position: absolute; left: -5px; top: 0; line-height: 29px; white-space: nowrap; }
+.row > b { font-weight: 400; }
+.row > em { left: auto; right: 7px; font-style: normal; }
+.mini { display: flex; align-items: center; height: 29px; gap: 5px; color: color-mix(in oklab, color-mix(in oklab, var(--c), #000 34%), color-mix(in oklab, var(--c), #fff 26%) var(--mix)); }
+.mini .icon { width: 13px; height: 13px; color: var(--c); }
+.who { display: flex; align-items: center; height: 29px; gap: 6px; }
+.who i { width: 16px; height: 16px; border-radius: 50%; font: 500 9.5px/16px "Geist", sans-serif; text-align: center; color: color-mix(in oklab, color-mix(in oklab, var(--c), #000 30%), color-mix(in oklab, var(--c), #fff 40%) var(--mix)); background: color-mix(in oklab, var(--c) calc(20% + var(--d, 0) * 10%), var(--card)); }
+.group { position: absolute; left: 5px; right: 5px; top: 1px; width: 334px; height: 27px; padding: 0; border-radius: 8px; text-align: left; font: 500 13px "Geist", sans-serif; color: var(--ink); background: color-mix(in oklab, var(--c) calc(8% + var(--h) * 5% + var(--d, 0) * 5%), var(--card)); }
+.group .caret { position: absolute; left: 8px; top: 8.5px; width: 10px; height: 10px; color: color-mix(in oklab, var(--c) 60%, var(--quiet)); }
+.group .mini, .group .who { position: absolute; left: 25px; top: 0; height: 27px; }
+.group u { position: absolute; left: 112px; top: 0; line-height: 27px; text-decoration: none; color: var(--quiet); }
+.group em { position: absolute; right: 7px; top: 0; line-height: 27px; font-style: normal; font-weight: 500; }
+.group .who i { background: color-mix(in oklab, var(--c) 28%, var(--card)); }
+#ghost { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px 0 8px; border-radius: 7px; font-size: 12.5px; pointer-events: none; color: var(--ink); background: color-mix(in oklab, #fff, #2c2c30 var(--mix)); box-shadow: 0 0 0 .7px var(--line), 0 2px 4px rgb(0 0 0 / .06), 0 8px 18px -5px rgb(0 0 0 / .24); }
+#ghost span { width: 12px; height: 12px; color: var(--quiet); }

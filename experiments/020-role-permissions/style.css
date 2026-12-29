@@ -1,0 +1,27 @@
+main { height: 366px; }
+.people { height: 126px; z-index: 1; }
+.well { position: absolute; top: 8px; width: 86px; height: 110px; padding: 9px 9px 0 26px; border-radius: 9px; font-size: 12.5px; color: var(--mid); background: color-mix(in oklab, color-mix(in oklab, var(--ink) 3.5%, var(--card)), color-mix(in oklab, var(--c) 15%, var(--card)) calc(var(--on) * 100%)); }
+.well > span { position: absolute; left: 9px; top: 10.5px; width: 12px; height: 12px; color: color-mix(in oklab, var(--quiet), var(--c) calc(var(--on) * 100%)); }
+.well b { position: absolute; right: 9px; top: 10px; font-size: 11.5px; color: var(--quiet); }
+#seat { position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; border: 1.2px dashed color-mix(in oklab, var(--c) 60%, var(--card)); }
+.face { position: absolute; left: 0; top: 0; width: 28px; height: 28px; padding: 0; background: none; touch-action: none; cursor: grab; }
+.face span { position: absolute; inset: 0; border-radius: 50%; font: 500 10.5px/28px "Geist", sans-serif; letter-spacing: 0; text-align: center;
+  --rest: color-mix(in oklab, var(--c) calc(19% + var(--h) * 9% + var(--d, 0) * 10%), var(--card));
+  color: color-mix(in oklab, color-mix(in oklab, color-mix(in oklab, var(--c), #000 34%), color-mix(in oklab, var(--c), #fff 40%) var(--mix)), #fff calc(var(--s) * 100%));
+  background: color-mix(in oklab, var(--rest), var(--c) calc(var(--s) * 100%));
+  box-shadow: 0 0 0 1.5px var(--card), 0 calc(var(--l) * 5px) calc(var(--l) * 12px) rgb(0 0 0 / calc(var(--l) * .22));
+  transform: scale(calc(1 - var(--p) * .05 + var(--l) * .17)); }
+.face:focus-visible { border-radius: 50%; outline-offset: 2px; }
+.access { height: 199px; --c: #8e4ec6; }
+.tone { display: block; height: 21px; padding: 0; }
+.tone .glyph { left: 6px; width: 13px; height: 13px; margin-top: -6.5px; color: color-mix(in oklab, var(--c) 62%, var(--card)); }
+.tone .words { left: 24px; }
+.access .status { right: 70px; }
+.access .act { bottom: auto; top: 54px; }
+.access ul { position: absolute; left: 0; right: 0; top: 86px; list-style: none; }
+.access li { position: absolute; width: 135px; height: 25px; border-radius: 7px; background: color-mix(in oklab, color-mix(in oklab, var(--card), color-mix(in oklab, var(--c) 13%, var(--card)) calc(var(--gain) * 100%)), color-mix(in oklab, #f08c00 14%, var(--card)) calc(var(--loss) * 100%)); }
+.access li svg { position: absolute; left: 6px; top: 5px; width: 15px; height: 15px; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.access li rect { fill: color-mix(in oklab, color-mix(in oklab, color-mix(in oklab, var(--ink) 7%, var(--card)), color-mix(in oklab, var(--c) 20%, var(--card)) calc(var(--on) * 100%)), color-mix(in oklab, #f08c00 24%, var(--card)) calc(var(--loss) * 100%)); }
+.access li path { stroke: var(--c); }
+.access li path + path { stroke: #d97b00; }
+.access li span { position: absolute; left: 28px; top: 0; line-height: 25px; font-size: 13px; white-space: nowrap; color: color-mix(in oklab, var(--quiet), var(--ink) calc(var(--on) * 100% + var(--loss) * 60%)); }

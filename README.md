@@ -5,6 +5,30 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Data table](experiments/023-data-table)
+
+Drag a column to the top to group by it, with a subtotal for each group. Click a column to sort. Invoices are sample data.
+
+<img src="experiments/023-data-table/preview.gif" width="480" alt="Dragging the status column into a slot so invoices regroup under overdue, due and paid, sorting by amount, then grouping by owner instead">
+
+### [Spend limit](experiments/022-spend-limit)
+
+Drag the limit to see which day you'd reach it, then choose what happens next. Spending is sample data.
+
+<img src="experiments/022-spend-limit/preview.gif" width="480" alt="Dragging a limit line over a chart of monthly spending while the date it is reached moves, then switching between alert, slow down and pause">
+
+### [API keys](experiments/021-api-keys)
+
+See whether a key is still in use before you revoke it. Hold to confirm, or let go to cancel. Keys are made up, and the hold timing is from [microinteractions.dev](https://microinteractions.dev/hold-confirm/) (MIT).
+
+<img src="experiments/021-api-keys/preview.gif" width="480" alt="Showing and copying an API key, then holding a button to revoke an unused one while its usage chart turns red, and creating a new key">
+
+### [Role permissions](experiments/020-role-permissions)
+
+Drag someone to another role and see what they would gain or lose before you let go.
+
+<img src="experiments/020-role-permissions/preview.gif" width="480" alt="Dragging a teammate between viewer, editor and admin while a permission list highlights what changes">
+
 ### [Notification settings](experiments/019-notification-settings)
 
 Drag across the switches to change several at once, and see how many alerts a day you'd get. Volumes are sample data.
