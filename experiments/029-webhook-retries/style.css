@@ -1,0 +1,16 @@
+main { height: 329px; }
+.log { height: 145px; }
+.log h2 { position: absolute; left: 11px; top: 12px; font-size: 14px; line-height: 18px; font-weight: 550; font-variation-settings: "ROND" 25; }
+#chart { position: absolute; left: 11px; top: 42px; width: 262px; height: 58px; padding: 0; background: none; touch-action: none; }
+#chart svg { display: block; width: 262px; height: 58px; overflow: visible; }
+#chart:focus-visible { border-radius: 6px; outline-offset: 5px; }
+#brush { fill: color-mix(in oklab, var(--ink) 7%, var(--card)); }
+#mark { fill: var(--ink); }
+.scope { position: absolute; left: 11px; bottom: 15px; line-height: 16px; color: var(--quiet); }
+.act:disabled { cursor: default; color: var(--quiet); }
+.one { height: 140px; }
+#single { top: 10px; bottom: auto; }
+#tries { position: absolute; left: 11px; top: 95px; width: 262px; height: 34px; overflow: visible; }
+#tries line { stroke: color-mix(in oklab, var(--ink) 18%, var(--card)); stroke-width: 1.2; stroke-linecap: round; }
+#tries circle { fill: var(--n); }
+#tries text { font: 400 11px "Geist Mono", monospace; letter-spacing: -.03em; fill: var(--quiet); }

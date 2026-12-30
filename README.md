@@ -5,6 +5,12 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Webhook retries](experiments/029-webhook-retries)
+
+Drag across failed deliveries to replay them in order, or replay one on its own. Each one shows its tries and why it failed. The deliveries are simulated.
+
+<img src="experiments/029-webhook-retries/preview.gif" width="480" alt="Replaying one failed webhook, then dragging across an outage and replaying nine more, with one rejected for a missing currency">
+
 ### [Focal point picker](experiments/028-focal-point)
 
 Drag the point on a photo and every crop follows it. Hover a crop to see what it leaves out, or drag inside one to adjust it alone. Photo by [Roberto Nickson](https://unsplash.com/photos/7BjmDICVloE) on Unsplash.
