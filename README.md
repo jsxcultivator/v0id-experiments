@@ -5,6 +5,30 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Audience filter](experiments/027-audience-filter)
+
+Drag a rule and watch people move in or out of the group. Both charts show who still matches, so each filter reacts to the others. The customers are made up.
+
+<img src="experiments/027-audience-filter/preview.gif" width="480" alt="Dragging filters under a field of dots while matching customers slide to the left, then switching from all rules to any rule">
+
+### [Version history](experiments/026-version-history)
+
+Drag back through a document to see who changed what, then restore a version without losing the newer ones. The document is a sample.
+
+<img src="experiments/026-version-history/preview.gif" width="480" alt="Dragging a playhead through edits while words are highlighted or struck through, then restoring an older version and playing the history">
+
+### [CSV import](experiments/025-csv-import)
+
+Drag each column to the field it belongs to. You see the converted value before you let go, and the wrong type tells you why. The import is simulated.
+
+<img src="experiments/025-csv-import/preview.gif" width="480" alt="Drawing wires from CSV columns to customer fields, one turning amber on the wrong field, then rows travelling along the wires">
+
+### [Contrast picker](experiments/024-contrast-picker)
+
+A color picker that draws the line where text gets too hard to read. Fix contrast moves to the nearest color that passes, and light and dark mode each keep their own.
+
+<img src="experiments/024-contrast-picker/preview.gif" width="480" alt="Dragging a color past the 4.5 to 1 contrast line, fixing it, changing the hue and doing the same in dark mode">
+
 ### [Data table](experiments/023-data-table)
 
 Drag a column to the top to group by it, with a subtotal for each group. Click a column to sort. Invoices are sample data.

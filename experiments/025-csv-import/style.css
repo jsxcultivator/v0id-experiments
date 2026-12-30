@@ -1,0 +1,23 @@
+main { width: 352px; height: 340px; }
+.map { height: 252px; }
+.map h3 { position: absolute; top: 11px; font: 400 12px/15px "Geist", sans-serif; color: var(--quiet); }
+.end { position: absolute; width: 132px; height: 38px; padding: 0; border-radius: 9px; text-align: left; touch-action: none; }
+.end b { position: absolute; left: 31px; top: 4px; right: 6px; height: 16px; line-height: 16px; font-weight: 400; white-space: nowrap; color: var(--ink); }
+.end em { position: absolute; left: 31px; top: 19.5px; right: 6px; height: 15px; font: 400 12px/15px "Geist", sans-serif; letter-spacing: 0; color: var(--quiet); }
+.end b span, .end em span { position: absolute; left: 0; top: 0; white-space: nowrap; }
+.kind { position: absolute; left: 10px; top: 12.5px; width: 13px; height: 13px; color: color-mix(in oklab, var(--quiet), var(--c) calc(var(--on) * 100%)); }
+.col { left: 8px; cursor: grab; background: color-mix(in oklab, var(--ink) calc(3.5% + var(--h) * 3.5%), var(--card)); }
+.col b { font-size: 12.5px; }
+.field { left: 204px; font-size: 13px; opacity: calc(1 - var(--dim) * .55);
+  background: color-mix(in oklab, var(--c) calc((var(--on) * 9% + var(--aim) * 6%) * (1 + var(--d, 0) * .5)), var(--card)); }
+.dash { position: absolute; inset: 0; width: 132px; height: 38px; fill: none; }
+.dash rect { stroke-width: 1.1; stroke-dasharray: 4 3.5; stroke-linecap: round; stroke: color-mix(in oklab, color-mix(in oklab, var(--ink) 18%, var(--card)), var(--c) calc(var(--aim) * 100%)); opacity: calc(1 - var(--on)); }
+#wires { position: absolute; left: 0; top: 0; width: 344px; height: 250px; overflow: visible; pointer-events: none; }
+#wires path { fill: none; stroke: var(--c); stroke-width: 1.4; stroke-linecap: round; }
+#wires circle { fill: var(--card); stroke-width: 1.4; stroke: color-mix(in oklab, color-mix(in oklab, var(--ink) 26%, var(--card)), var(--c) calc(var(--on) * 100%)); }
+#wires .p { fill: var(--c); stroke: none; }
+.finish { height: 45px; }
+.finish .sign { top: 16.5px; width: 13px; height: 13px; color: var(--tone); }
+.finish .status { top: 14px; right: 120px; }
+.finish .act { bottom: 10px; color: color-mix(in oklab, var(--quiet), var(--ink) calc(var(--r) * 100%)); }
+.finish .act:disabled { cursor: default; }

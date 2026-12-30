@@ -1,0 +1,24 @@
+main { height: 366px; }
+.time { height: 142px; }
+.time .name { top: 11px; }
+.time .status { left: 11px; top: 31px; }
+.time .act { bottom: auto; top: 15px; }
+#play { position: absolute; left: 11px; top: 80px; width: 25px; height: 25px; border-radius: 8px; color: var(--mid); background: color-mix(in oklab, var(--ink) calc(5% + var(--h) * 4%), var(--card)); transform: scale(calc(1 - var(--p) * .05)); }
+#play span { position: absolute; left: 7px; top: 7px; width: 11px; height: 11px; }
+#track { position: absolute; left: 48px; top: 54px; width: 224px; height: 82px; padding: 0; border-radius: 8px; background: none; touch-action: none; cursor: ew-resize; }
+#track svg { position: absolute; left: 0; top: 0; width: 224px; height: 64px; overflow: visible; }
+#track rect { fill: color-mix(in oklab, color-mix(in oklab, var(--ink) 11%, var(--card)), var(--c) calc(var(--lit) * 100%)); }
+#track .low { fill: color-mix(in oklab, color-mix(in oklab, var(--ink) 11%, var(--card)), color-mix(in oklab, var(--c) 38%, var(--card)) calc(var(--lit) * 100%)); }
+#track i { position: absolute; left: 0; top: 2px; width: 1.5px; height: 62px; border-radius: 1px; background: color-mix(in oklab, var(--ink) 55%, var(--card)); }
+#track:focus-visible { outline-offset: 0; }
+#who { position: absolute; left: 48px; top: 112px; width: 22px; height: 22px; border-radius: 50%; font: 500 9.5px/22px "Geist", sans-serif; color: #fff; background: var(--c); box-shadow: 0 0 0 2px var(--card); pointer-events: none; }
+#who span { position: absolute; inset: 0; text-align: center; }
+.doc h2 { position: absolute; left: 11px; top: 11px; font-size: 14px; font-weight: 550; font-variation-settings: "ROND" 25; }
+#delta { position: absolute; right: 11px; top: 12px; display: flex; gap: 8px; }
+#delta b { font-weight: 400; color: color-mix(in oklab, color-mix(in oklab, var(--c), #000 20%), color-mix(in oklab, var(--c), #fff 30%) var(--mix)); }
+#delta u { text-decoration: none; color: var(--quiet); }
+#text { position: absolute; left: 11px; top: 37px; width: 262px; font-size: 14px; line-height: 22px; }
+#text > span { position: absolute; left: 0; top: 0; white-space: nowrap; }
+#text i { position: absolute; left: var(--left); right: var(--right); top: 1.5px; bottom: 1.5px; border-radius: var(--round); opacity: var(--add); background: color-mix(in oklab, var(--c) calc(15% + var(--d, 0) * 13%), var(--card)); }
+#text b { position: relative; font-weight: 400; color: color-mix(in oklab, color-mix(in oklab, var(--ink), color-mix(in oklab, color-mix(in oklab, var(--c, var(--ink)), #000 38%), color-mix(in oklab, var(--c, var(--ink)), #fff 45%) var(--mix)) calc(var(--add) * 100%)), var(--quiet) calc(var(--cut) * 100%)); }
+#text u { position: absolute; left: 0; right: var(--right); top: 11px; height: 1.2px; background: var(--quiet); opacity: var(--cut); }

@@ -1,0 +1,28 @@
+main { height: 374px; }
+.crowd { height: 146px; }
+.crowd h2 { position: absolute; left: 11px; top: 15px; font-size: 15px; font-weight: 550; font-variation-settings: "ROND" 25; }
+.crowd h2 b { font: 500 14.5px "Geist Mono", monospace; letter-spacing: -.03em; }
+.crowd canvas { position: absolute; left: 11px; top: 52px; }
+#modes { position: absolute; right: 8px; top: 8px; width: 150px; height: 30px; display: flex; padding: 2px; border-radius: 9px; background: color-mix(in oklab, var(--ink) 5.5%, var(--card)); }
+#modes i { position: absolute; left: 2px; top: 2px; bottom: 2px; width: calc((100% - 4px) / 2); border-radius: 7px; background: color-mix(in oklab, #fff, #38383c var(--mix)); box-shadow: 0 0 0 .6px var(--line), 0 1px 2px rgb(0 0 0 / .08); }
+#modes button { position: relative; flex: 1; padding: 0; background: none; font-size: 12.5px; color: color-mix(in oklab, color-mix(in oklab, var(--quiet), var(--ink) calc(var(--h) * 45%)), var(--ink) calc(var(--on) * 100%)); }
+#modes button:focus-visible { border-radius: 7px; outline-offset: -1px; }
+.rules { height: 180px; }
+.rule { position: absolute; left: 11px; right: 11px; height: 60px; }
+.rule h3 { position: absolute; left: 0; top: 0; font: 400 13px/16px "Geist", sans-serif; }
+.rule p { position: absolute; right: 0; top: 0; font-size: 13px; line-height: 16px; color: var(--quiet); font-variant-numeric: tabular-nums; }
+#plan { top: 13px; }
+#plan > div { position: absolute; right: -3px; top: -4px; display: flex; gap: 5px; }
+.opt { display: flex; align-items: center; gap: 5px; height: 24px; padding: 0 8px 0 7px; border-radius: 7px; font: 500 12px "Geist", sans-serif;
+  color: color-mix(in oklab, var(--quiet), color-mix(in oklab, color-mix(in oklab, var(--c), #000 34%), color-mix(in oklab, var(--c), #fff 26%) var(--mix)) calc(var(--on) * 100%));
+  background: color-mix(in oklab, color-mix(in oklab, var(--ink) calc(4.5% + var(--h) * 4%), var(--card)), color-mix(in oklab, var(--c) calc(12% + var(--h) * 5% + var(--d, 0) * 8%), var(--card)) calc(var(--on) * 100%)); transform: scale(calc(1 - var(--p) * .05)); }
+.opt i { width: 6px; height: 6px; border-radius: 50%; background: color-mix(in oklab, color-mix(in oklab, var(--ink) 24%, var(--card)), var(--c) calc(var(--on) * 100%)); }
+#seen { top: 52px; }
+#spent { top: 115px; }
+.rule > button { position: absolute; left: 0; top: 19px; width: 262px; height: 36px; padding: 0; background: none; touch-action: none; cursor: ew-resize; }
+.rule svg { position: absolute; left: 0; top: 4px; width: 262px; height: 28px; }
+.rule .all { fill: color-mix(in oklab, var(--ink) 12%, var(--card)); }
+.rule .hit { fill: color-mix(in oklab, var(--ink) 78%, var(--card)); }
+.rule > button i { position: absolute; left: 0; top: 1px; width: 2px; height: 34px; border-radius: 1px; background: var(--ink); }
+.rule > button i::after { content: ""; position: absolute; left: -4px; top: 9px; width: 10px; height: 16px; border-radius: 5px; background: color-mix(in oklab, #fff, #3a3a3e var(--mix)); box-shadow: 0 0 0 .7px color-mix(in oklab, var(--line), var(--ink) 14%), 0 1px 3px rgb(0 0 0 / .18); transform: scale(calc(1 + var(--g) * .14)); }
+.rule > button:focus-visible { border-radius: 6px; outline-offset: 1px; }
