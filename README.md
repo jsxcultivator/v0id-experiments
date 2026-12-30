@@ -5,6 +5,12 @@
 
 Small interface ideas, built properly. Each one is a working component you can open, use and take apart.
 
+### [Focal point picker](experiments/028-focal-point)
+
+Drag the point on a photo and every crop follows it. Hover a crop to see what it leaves out, or drag inside one to adjust it alone. Photo by [Roberto Nickson](https://unsplash.com/photos/7BjmDICVloE) on Unsplash.
+
+<img src="experiments/028-focal-point/preview.gif" width="480" alt="Dragging a focal point across a photo of a canoe while banner, thumbnail, square and story crops follow, then adjusting the story crop alone">
+
 ### [Audience filter](experiments/027-audience-filter)
 
 Drag a rule and watch people move in or out of the group. Both charts show who still matches, so each filter reacts to the others. The customers are made up.
