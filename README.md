@@ -19,6 +19,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="experiments/039-pixel-sliders"><img src="experiments/039-pixel-sliders/preview.gif" width="100%" alt="Dragging three chunky sliders for speed, volume and brightness, each drawing its own pixel pattern"></a>
+      <br><b><a href="experiments/039-pixel-sliders">Pixel sliders</a></b>
+      <br>Speed, volume and brightness, each drawn by its own value.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/041-scratch-card"><img src="experiments/041-scratch-card/preview.gif" width="100%" alt="Tilting a foil gift card with an engraved ammonite, scratching its silver strip to reveal a code, then copying it"></a>
+      <br><b><a href="experiments/041-scratch-card">Scratch card</a></b>
+      <br>Scratch the strip to reveal the code, then copy it.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="experiments/012-file-upload"><img src="experiments/012-file-upload/preview.gif" width="100%" alt="A file upload tray where one file loses its connection and resumes after Retry, then the tray folds into its header, pauses, and finishes in dark mode"></a>
       <br><b><a href="experiments/012-file-upload">File upload</a></b>
       <br>Pause everything, or retry a dropped file without starting over.
@@ -58,6 +70,18 @@
 ## Data
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="experiments/042-fare-grid"><img src="experiments/042-fare-grid/preview.gif" width="100%" alt="Narrowing the length of a trip so a diagonal band of fares stays lit and a ring moves to the cheapest one"></a>
+      <br><b><a href="experiments/042-fare-grid">Fare grid</a></b>
+      <br>Pick a length of stay and the cheapest dates find you.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/040-region-failover"><img src="experiments/040-region-failover/preview.gif" width="100%" alt="Draining Frankfurt on a dotted world map so neighbouring regions take over its land and traffic"></a>
+      <br><b><a href="experiments/040-region-failover">Region failover</a></b>
+      <br>Drain a region and watch its traffic move to the others.
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="experiments/023-data-table"><img src="experiments/023-data-table/preview.gif" width="100%" alt="Dragging the status column into a slot so invoices regroup under overdue, due and paid, sorting by amount, then grouping by owner instead"></a>
@@ -162,7 +186,7 @@ Everything is plain HTML, CSS and JavaScript. Each folder in `experiments` has:
 | --- | --- |
 | `index.html` | The page |
 | `main.js` | The interaction |
-| `style.css` | Its styles |
+| `style.css` | Its styles, unless they are in `index.html` |
 | `video.mp4` | The full video |
 
 To take one with you, copy its folder along with `lib` and `fonts`, and keep the same folder layout. They work with a keyboard and respect reduced motion.
@@ -172,5 +196,6 @@ The data is made up, and uploads, deliveries, builds and timings are simulated.
 ## Credits
 
 - **Fonts:** [Allo](https://allo.joshpuckett.me) by Josh Puckett, [Geist and Geist Mono](https://github.com/vercel/geist-font), and [Inter](https://github.com/rsms/inter), all under the SIL Open Font License.
-- **Icons:** [Phosphor](https://phosphoricons.com) (MIT).
+- **Icons:** [Phosphor](https://phosphoricons.com) (MIT). Airline logos from [Simple Icons](https://simpleicons.org) (CC0). The trademarks belong to their owners.
+- **World map:** [Natural Earth](https://www.naturalearthdata.com) (public domain).
 - **Hold timing in API keys:** [microinteractions.dev](https://microinteractions.dev/hold-confirm/) (MIT).

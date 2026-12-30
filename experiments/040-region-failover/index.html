@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Region failover</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<style>
+body { background: #050505; color: #ededed; }
+:focus-visible { outline-color: #ededed; }
+main { width: 690px; padding: 5px; border-radius: 26px; background: #0e0e0e; box-shadow: 0 0 0 1px #232323; }
+section { border-radius: 21px; background: #131313; box-shadow: 0 0 0 1px #242424; overflow: hidden; }
+header { display: flex; justify-content: space-between; padding: 17px 20px 0; height: 62px; }
+h1 { font-size: 15px; line-height: 19px; font-weight: 550; }
+header p { font-size: 12.5px; line-height: 17px; color: #858585; margin-top: 2px; }
+header .r { text-align: right; } header .r .num { font-size: 15px; line-height: 19px; }
+#map { display: block; margin: 2px 20px 8px; }
+ul { list-style: none; border-top: 1px solid #222; padding: 7px 8px; }
+li { display: grid; grid-template-columns: 20px 118px 1fr 74px 74px 100px; align-items: center; height: 33px; padding: 0 12px; border-radius: 9px; font-size: 13px; }
+li.on { background: #1c1c1c; }
+li svg { display: block; } li .num { font-size: 12.5px; text-align: right; } li .num i { font-style: normal; color: #707070; }
+li canvas { display: block; }
+li button { justify-self: end; background: none; color: inherit; font-size: 13px; height: 25px; padding: 0 9px; margin-right: -9px; border-radius: 7px; position: relative; }
+li button span { display: block; }
+li.on button.act { background: #2c2c2c; color: #fff !important; }
+</style>
+<main><section aria-label="Traffic by region">
+  <header><div><h1 class="heading">Global traffic</h1><p id="says"></p></div><div class="r"><div class="num" id="total"></div><p id="median"></p></div></header>
+  <canvas id="map" aria-hidden="true"></canvas>
+  <ul id="rows"></ul>
+</section></main>
+<script type="module" src="main.js"></script>
+</html>

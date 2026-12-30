@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel sliders</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<style>
+body { background: #fff; }
+main { display: grid; gap: 20px; width: 704px; }
+.bar { position: relative; width: 704px; height: 112px; touch-action: none; cursor: pointer; overflow: hidden; }
+.bar canvas { position: absolute; inset: 0; }
+.label { position: absolute; top: 0; height: 112px; display: grid; place-items: center start; font: 550 29px/1 "Allo", sans-serif; font-variation-settings: "ROND" 0; letter-spacing: -0.015em; pointer-events: none; }
+.knob { position: absolute; left: 0; top: 0; width: 112px; height: 112px; border-radius: 0; display: grid; place-items: center; font: 550 31px/1 "Allo", sans-serif; font-variation-settings: "ROND" 0; font-feature-settings: "tnum"; letter-spacing: -0.02em; touch-action: none; }
+.knob:focus-visible { outline: 3px solid currentColor; outline-offset: -9px; }
+</style>
+<main aria-label="Playback">
+  <div class="bar" id="speed"></div>
+  <div class="bar" id="volume"></div>
+  <div class="bar" id="brightness"></div>
+</main>
+<script type="module" src="main.js"></script>
+</html>
