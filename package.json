@@ -3,18 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node scripts/serve.mjs",
-    "test": "node scripts/test.mjs",
-    "record": "node scripts/record.mjs",
-    "post": "node scripts/post.mjs",
-    "assets": "node scripts/assets.mjs",
-    "replace": "node scripts/replace.mjs"
-  },
-  "devDependencies": {
-    "@fontsource-variable/geist": "^6.0.0",
-    "@fontsource-variable/geist-mono": "^6.0.0",
-    "@fontsource-variable/inter": "^6.0.0",
-    "allo-font": "^1.2.5",
-    "playwright": "^1.66.1"
+    "dev": "node scripts/serve.mjs"
   }
 }
