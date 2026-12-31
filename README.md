@@ -142,29 +142,46 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="experiments/046-docker-layers"><img src="experiments/046-docker-layers/preview.gif" width="100%" alt="Dragging a line of a Dockerfile lower so more layers stay in cache and the next build is faster"></a>
+      <br><b><a href="experiments/046-docker-layers">Docker layer cache</a></b>
+      <br>Reorder a Dockerfile and see which layers get reused.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/050-database-index"><img src="experiments/050-database-index/preview.gif" width="100%" alt="A query reading all 710 pages of a table, then only 6 after an index is added"></a>
+      <br><b><a href="experiments/050-database-index">Database index</a></b>
+      <br>See how many pages a query reads with and without an index.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="experiments/051-bundle-size"><img src="experiments/051-bundle-size/preview.gif" width="100%" alt="Switching libraries to lazy loading so their cubes fly off the first load"></a>
+      <br><b><a href="experiments/051-bundle-size">Bundle size</a></b>
+      <br>Lazy-load libraries and watch the first load shrink.
+    </td>
+    <td width="50%" valign="top">
       <a href="experiments/043-answer-sources"><img src="experiments/043-answer-sources/preview.gif" width="100%" alt="An agent checking seven sources about MCP, then their logos flying into the written answer beside the facts they support"></a>
       <br><b><a href="experiments/043-answer-sources">Research agent</a></b>
       <br>Each source an agent checks becomes a citation in its answer.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/029-webhook-retries"><img src="experiments/029-webhook-retries/preview.gif" width="100%" alt="Replaying one failed webhook, then dragging across an outage and replaying nine more, with one rejected for a missing currency"></a>
       <br><b><a href="experiments/029-webhook-retries">Webhook retries</a></b>
       <br>Drag across failed deliveries to replay them in order.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="experiments/017-rollout"><img src="experiments/017-rollout/preview.gif" width="100%" alt="Dragging a release to 60 percent of traffic until squares turn red, rolling back, then taking the fixed version to everyone"></a>
       <br><b><a href="experiments/017-rollout">Gradual rollout</a></b>
       <br>Send a new version to more traffic, or roll it back.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/010-bisect"><img src="experiments/010-bisect/preview.gif" width="100%" alt="A card testing commits, halving the suspects each time until it finds the one that broke checkout, then reverting it"></a>
       <br><b><a href="experiments/010-bisect">Find the bad commit</a></b>
       <br>Sixty-four commits, six tests. Follow the search row by row.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="experiments/013-animation-performance"><img src="experiments/013-animation-performance/preview.gif" width="100%" alt="Two cards charting slow frames in red, which drop to one square per frame after switching to transform and opacity"></a>
       <br><b><a href="experiments/013-animation-performance">Animation performance</a></b>
@@ -198,7 +215,7 @@ Everything is plain HTML, CSS and JavaScript. Each folder in `experiments` has:
 
 To take one with you, copy its folder along with `lib` and `fonts`, and keep the same folder layout. They work with a keyboard and respect reduced motion.
 
-The data is made up, except the facts in Research agent, and uploads, deliveries, builds and timings are simulated.
+The data is made up, except the facts in Research agent, the package sizes in Bundle size and the page counts in Database index, and uploads, deliveries, builds and timings are simulated.
 
 ## Credits
 

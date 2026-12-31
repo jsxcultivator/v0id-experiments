@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Docker layer cache</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+@font-face { font-family: "Hanken Grotesk"; src: url("../../fonts/hanken-grotesk.woff2") format("woff2"); font-weight: 100 900; }
+body, h1, button { font-family: "Hanken Grotesk", sans-serif; font-variation-settings: normal; letter-spacing: 0; }
+.mono { font-family: "Geist Mono", monospace; letter-spacing: -0.02em; }
+body { background: #f5f6f8; color: #17181c; }
+main { position: relative; width: 880px; height: 560px; border-radius: 26px; background: #fff; box-shadow: 0 0 0 .6px #0000001f, 0 1px 2px #0000000a, 0 18px 40px -22px #00000030; }
+h1 { position: absolute; left: 28px; top: 23px; font-size: 19px; line-height: 24px; font-weight: 640; } #sub { position: absolute; left: 28px; top: 49px; font-size: 14.5px; line-height: 20px; color: #797b83; }
+#lines { position: absolute; left: 20px; top: 88px; width: 392px; height: 292px; padding: 8px; border-radius: 16px; background: #f5f6f8; } .line { position: absolute; left: 8px; width: 376px; height: 42px; padding: 0 12px 0 40px; border-radius: 10px; font-size: 14px; line-height: 42px; white-space: nowrap; touch-action: none; background: #f5f6f8; } .line em { font-style: normal; font-weight: 600; } .line .no { position: absolute; left: 14px; color: #a9abb3; }
+.line.grab { cursor: grab; } .line.on { background: #ecedf1; } .line.held { cursor: grabbing; z-index: 2; background: #fff; box-shadow: 0 0 0 .6px #00000026, 0 8px 18px -6px #00000038; } .line svg { position: absolute; right: 12px; top: 14px; width: 14px; height: 14px; fill: #b4b6be; } .line.on svg, .line.held svg { fill: #4b4d55; }
+#cost { position: absolute; left: 28px; top: 402px; font-size: 14.5px; line-height: 20px; color: #797b83; } #sec { position: absolute; left: 27px; top: 422px; font-size: 40px; line-height: 48px; letter-spacing: -.055em; }
+#acts { position: absolute; left: 28px; top: 487px; display: flex; gap: 8px; } #edit { width: 148px; } #build { width: 172px; } .btn .face > .dots { width: 52px; height: 17px; } .dots circle { fill: currentColor; }
+#stack { position: absolute; left: 424px; top: 0; } :focus-visible { outline-color: #2f6bff; }
+</style>
+<main aria-label="Docker layer cache">
+  <h1>Docker layer cache</h1><p id="sub" role="status"></p><div id="lines" class="mono"></div>
+  <p id="cost">After a code change, a build takes</p><div id="sec" class="mono"></div>
+  <div id="acts"><button id="edit" class="btn"></button><button id="build" class="btn"></button></div><canvas id="stack" aria-hidden="true"></canvas>
+</main>
+<script type="module" src="main.js"></script>
+</html>

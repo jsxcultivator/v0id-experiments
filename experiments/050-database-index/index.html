@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Database index</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+@font-face { font-family: "Hanken Grotesk"; src: url("../../fonts/hanken-grotesk.woff2") format("woff2"); font-weight: 100 900; }
+body, h1, button { font-family: "Hanken Grotesk", sans-serif; font-variation-settings: normal; letter-spacing: 0; }
+.mono { font-family: "Geist Mono", monospace; letter-spacing: -0.02em; }
+body { background: #f4f7f5; color: #14201b; }
+main { position: relative; width: 880px; height: 560px; border-radius: 26px; background: #fff; box-shadow: 0 0 0 .6px #0000001f, 0 1px 2px #0000000a, 0 18px 40px -22px #00000030; }
+h1 { position: absolute; left: 28px; top: 23px; font-size: 19px; line-height: 24px; font-weight: 640; } #sub { position: absolute; left: 28px; top: 49px; font-size: 14.5px; line-height: 20px; color: #74807a; }
+#sql { position: absolute; left: 20px; top: 88px; width: 372px; height: 108px; padding: 15px 20px; border-radius: 16px; background: #f4f7f5; font-size: 14.5px; line-height: 26px; white-space: pre; } #sql b { font-weight: 600; } #sql span { color: #0b8a5b; }
+#who { position: absolute; left: 20px; top: 208px; width: 372px; } #who p { padding: 0 8px 6px; font-size: 14.5px; line-height: 20px; color: #74807a; } #who button { position: relative; width: 87px; height: 38px; margin-right: 8px; border-radius: 12px; background: #f4f7f5; color: #55625b; font-size: 15px; font-weight: 560; } #who button:last-child { margin: 0; } #who button.hot { background: #e9efeb; } #who button[aria-pressed=true] { background: #dff3e9; color: #08734b; }
+#cost { position: absolute; left: 28px; top: 304px; font-size: 14.5px; line-height: 20px; color: #74807a; } #count { position: absolute; left: 26px; top: 324px; font-size: 62px; line-height: 72px; letter-spacing: -.06em; } #then { position: absolute; left: 28px; top: 402px; font-size: 14.5px; line-height: 21px; color: #74807a; }
+#acts { position: absolute; left: 28px; top: 487px; display: flex; gap: 8px; } #add { width: 154px; } #run { width: 138px; } #stage { position: absolute; left: 408px; top: 0; } :focus-visible { outline-color: #0fa36b; }
+</style>
+<main aria-label="Database index">
+  <h1>Database index</h1><p id="sub"></p><div id="sql" class="mono"></div>
+  <div id="who"><p>Customer</p></div><p id="cost">Pages read</p><div id="count" class="mono"></div><p id="then" role="status"></p>
+  <div id="acts"><button id="run" class="btn"></button><button id="add" class="btn"></button></div><canvas id="stage" aria-hidden="true"></canvas>
+</main>
+<script type="module" src="main.js"></script>
+</html>
