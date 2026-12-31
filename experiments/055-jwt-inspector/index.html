@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JWT inspector</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+:root { --head: color-mix(in oklab, #d6409f, #f07cc4 var(--mix)); --load: color-mix(in oklab, #2b66f6, #7ea8ff var(--mix)); --good: color-mix(in oklab, #1f8a50, #63d08d var(--mix)); --bad: color-mix(in oklab, #d06a00, #ffac4d var(--mix)); }
+main { width: 374px; }
+#token { height: 143px; }
+#text { position: absolute; left: 14px; top: 14px; width: 338px; height: 115px; cursor: default; }
+#text span { position: absolute; width: 9.6px; height: 23px; text-align: center; font: 500 14.5px/23px "Geist Mono", monospace; color: var(--c); }
+#text span.lit { background: color-mix(in oklab, var(--c) 17%, var(--card)); }
+#text span.lit.l { border-radius: 5px 0 0 5px; } #text span.lit.r { border-radius: 0 5px 5px 0; } #text span.lit.l.r { border-radius: 5px; }
+#claims { padding: 5px 0; }
+.row { position: relative; height: 39px; }
+.row::before { content: ''; position: absolute; inset: 1px 5px; border-radius: 9px; background: color-mix(in oklab, var(--c) calc(var(--on, 0) * 9%), transparent); }
+.row > * { position: absolute; }
+.row code { left: 15px; top: 10px; font: 500 13.5px/19px "Geist Mono", monospace; letter-spacing: -.03em; color: var(--c); }
+.row p { left: 66px; top: 10px; font-size: 13.5px; line-height: 19px; }
+.row .seg { left: 62px; right: 11px; top: 4.5px; }
+.row small { right: 16px; top: 11px; font-size: 12.5px; line-height: 17px; color: var(--quiet); }
+#server { height: 62px; }
+#asks, #status { position: absolute; left: 14px; top: 12px; height: 19px; font: 500 14px/19px "Geist Mono", monospace; letter-spacing: -.03em; }
+#status { left: 121px; color: var(--c); font-weight: 600; }
+#status span, #why span { position: absolute; left: 0; white-space: nowrap; }
+#why { position: absolute; left: 14px; top: 32px; height: 17px; font-size: 12.5px; line-height: 17px; color: var(--quiet); }
+#sign { position: absolute; right: 11px; top: 12px; width: 116px; height: 38px; border-radius: 11px; font-size: 14px; }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>

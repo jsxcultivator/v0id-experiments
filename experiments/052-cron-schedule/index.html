@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cron schedule</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<style>
+:root { --hours: color-mix(in oklab, #2b66f6, #6d9bff var(--mix)); --days: color-mix(in oklab, #7c4ddb, #ae8bff var(--mix)); }
+main { width: 374px; }
+#plan { height: 318px; }
+#fields { position: absolute; left: 12px; top: 13px; display: flex; }
+.f { position: relative; height: 46px; border-radius: 9px; cursor: default; background: color-mix(in oklab, var(--c, var(--ink)) calc(var(--on, 0) * 11%), var(--card)); }
+.f b { position: absolute; left: 8px; top: 4px; height: 24px; font: 500 20px/24px "Geist Mono", monospace; letter-spacing: -.05em; color: var(--c, var(--quiet)); }
+.f b span { position: absolute; left: 0; white-space: nowrap; }
+.f small { position: absolute; left: 8px; top: 27px; font-size: 11.5px; line-height: 14px; color: var(--quiet); }
+#copy { position: absolute; right: 12px; top: 18px; width: 32px; height: 32px; border-radius: 9px; color: var(--mid); background: color-mix(in oklab, var(--ink) calc(var(--h) * 4%), var(--card)); box-shadow: 0 0 0 .7px var(--line), 0 1px 1.5px rgb(0 0 0 / .05); transform: scale(calc(1 - var(--p) * .05)); }
+#copy > span { position: absolute; inset: 9px; }
+#says { position: absolute; left: 20px; top: 74px; height: 18px; font-size: 14px; font-weight: 600; line-height: 18px; }
+#says span { position: absolute; left: 0; white-space: nowrap; }
+#grid { position: absolute; left: 0; top: 98px; border-radius: 10px; cursor: crosshair; touch-action: none; }
+#every { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; align-items: center; }
+#every label { width: 54px; flex: none; padding-left: 8px; font-size: 13px; color: var(--quiet); }
+#every .seg { flex: 1; }
+#next { height: 58px; }
+#next .ic { position: absolute; left: 18px; top: 23px; width: 12px; height: 12px; color: var(--hours); }
+#next > p { position: absolute; left: 37px; top: 20.5px; line-height: 17px; font-size: 13px; color: var(--quiet); }
+.run { position: absolute; top: 11px; width: 80px; height: 36px; }
+.run b { position: absolute; left: 0; top: 0; height: 18px; font: 500 14px/18px "Geist Mono", monospace; letter-spacing: -.03em; }
+.run small { position: absolute; left: 0; top: 18px; height: 16px; font-size: 12px; line-height: 16px; color: var(--quiet); }
+.run span { position: absolute; left: 0; white-space: nowrap; }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>

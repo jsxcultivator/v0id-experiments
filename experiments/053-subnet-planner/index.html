@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subnet planner</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<style>
+main { width: 374px; align-self: start; margin-top: 38px; }
+#map { height: 252px; }
+#land { position: absolute; left: 0; top: 0; border-radius: 12px; }
+.fact { position: absolute; top: 14px; }
+.fact b { display: block; font: 500 26px/28px "Geist Mono", monospace; letter-spacing: -.06em; }
+.fact small { display: block; margin-top: 1px; font-size: 12.5px; line-height: 16px; color: var(--quiet); }
+#free { left: 16px; } #lost { right: 16px; text-align: right; }
+#lost b { color: var(--quiet); }
+#list { overflow: hidden auto; scrollbar-width: none; }
+#rows { position: relative; margin: 5px; }
+.net { position: absolute; left: 0; right: 0; top: 0; height: 32px; border-radius: 8px; background: color-mix(in oklab, var(--ink) calc(var(--on, 0) * 4.5%), transparent); }
+.net > * { position: absolute; }
+.net .key { left: 10px; top: 11px; width: 10px; height: 10px; border-radius: 3px; }
+.net .cidr { left: 29px; top: 7px; font: 500 13px/18px "Geist Mono", monospace; letter-spacing: -.03em; }
+.net .room { left: 158px; top: 7px; font-size: 13px; line-height: 18px; color: var(--quiet); }
+.net button { top: 4px; height: 24px; border-radius: 7px; font-size: 12.5px; color: var(--mid); background: color-mix(in oklab, var(--ink) calc(var(--h, 0) * 4%), var(--card)); box-shadow: 0 0 0 .7px var(--line), 0 1px 1.5px rgb(0 0 0 / .05); transform: scale(calc(1 - var(--p, 0) * .05)); }
+.net .join { right: 58px; width: 56px; } .net .cut { right: 5px; width: 47px; }
+#tip { font: 500 12px/16px "Geist Mono", monospace; letter-spacing: -.03em; }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>

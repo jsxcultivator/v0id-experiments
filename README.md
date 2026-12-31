@@ -142,6 +142,30 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="experiments/052-cron-schedule"><img src="experiments/052-cron-schedule/preview.gif" width="100%" alt="Dragging across a week of hours while the cron line and the next three runs update"></a>
+      <br><b><a href="experiments/052-cron-schedule">Cron schedule</a></b>
+      <br>Drag across the week to write a cron line.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/053-subnet-planner"><img src="experiments/053-subnet-planner/preview.gif" width="100%" alt="Splitting a block of 256 addresses into smaller subnets and merging two back together"></a>
+      <br><b><a href="experiments/053-subnet-planner">Subnet planner</a></b>
+      <br>Split a block of addresses and see how many stay usable.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="experiments/054-merge-conflicts"><img src="experiments/054-merge-conflicts/preview.gif" width="100%" alt="Picking a side for three conflicts as the chosen lines slide into the merged file"></a>
+      <br><b><a href="experiments/054-merge-conflicts">Merge conflicts</a></b>
+      <br>Pick a side, or both, and watch the merged file come together.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/055-jwt-inspector"><img src="experiments/055-jwt-inspector/preview.gif" width="100%" alt="Pointing at claims to light up their characters in a token, then changing the role and signing it again"></a>
+      <br><b><a href="experiments/055-jwt-inspector">JWT inspector</a></b>
+      <br>See which characters hold each claim, then edit and sign the token again.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="experiments/046-docker-layers"><img src="experiments/046-docker-layers/preview.gif" width="100%" alt="Dragging a line of a Dockerfile lower so more layers stay in cache and the next build is faster"></a>
       <br><b><a href="experiments/046-docker-layers">Docker layer cache</a></b>
       <br>Reorder a Dockerfile and see which layers get reused.

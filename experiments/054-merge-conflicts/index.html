@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merge conflicts</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<style>
+:root { --main: #2b7fff; --branch: #8b5cf6; --todo: #f08c00; }
+main { width: 966px; }
+#inner { height: 540px; }
+.pane { position: absolute; top: 1px; height: 482px; border-radius: 12px; background: var(--card); box-shadow: 0 0 0 .6px var(--line), 0 1px 2px rgb(0 0 0 / .045); }
+.pane > .chip { position: absolute; left: 12px; top: 11px; }
+.pane > p { position: absolute; right: 13px; top: 13px; font-size: 12.5px; line-height: 17px; color: var(--quiet); }
+.code { position: absolute; left: 0; right: 0; top: 43px; }
+#bands { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.ln { position: absolute; left: 0; top: 0; height: 25px; font: 400 13px/25px "Geist Mono", monospace; letter-spacing: -.03em; white-space: pre; }
+.ln b { font-weight: 600; } .ln i { font-style: normal; color: color-mix(in oklab, var(--ink) 62%, var(--card)); }
+.no { position: absolute; left: 0; width: 26px; height: 25px; text-align: right; font: 400 11.5px/25px "Geist Mono", monospace; color: color-mix(in oklab, var(--quiet) 70%, var(--card)); }
+.take { position: absolute; left: 0; top: 0; width: 28px; height: 28px; margin: -14px; border-radius: 50%; color: color-mix(in oklab, var(--c), var(--ink) calc(var(--mix) * .15)); background: color-mix(in oklab, var(--c) calc(var(--on) * 100% + var(--h) * (1 - var(--on)) * 10%), var(--card)); box-shadow: 0 0 0 1px color-mix(in oklab, var(--c) 38%, var(--card)), 0 1px 3px rgb(0 0 0 / .1); }
+.take span { position: absolute; inset: 0; display: grid; place-items: center; }
+.take svg { width: 13px; height: 13px; }
+.take .no2 { color: #fff; font: 600 13px/1 "Hanken Grotesk", sans-serif; }
+.ask { position: absolute; left: 0; top: 0; height: 25px; font-size: 13px; line-height: 25px; color: color-mix(in oklab, #b45f00, #ffb35c var(--mix)); white-space: nowrap; }
+#foot { position: absolute; left: 4px; right: 4px; bottom: 4px; height: 49px; }
+#note { position: absolute; left: 11px; top: 16px; height: 18px; font-size: 13.5px; line-height: 18px; color: var(--quiet); }
+#note span { position: absolute; left: 0; white-space: nowrap; }
+#commit { position: absolute; right: 2px; top: 6px; width: 172px; height: 38px; border-radius: 11px; font-size: 14px; }
+</style>
+<link rel="stylesheet" href="../../lib/button.css">
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>
