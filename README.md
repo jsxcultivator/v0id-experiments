@@ -142,70 +142,77 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="experiments/057-interactive-rebase"><img src="experiments/057-interactive-rebase/preview.gif" width="100%" alt="Dragging a commit onto another to combine them, dropping one, then rebasing as each hash changes"></a>
+      <br><b><a href="experiments/057-interactive-rebase">Interactive rebase</a></b>
+      <br>Combine, reorder or drop commits and see which hashes change.
+    </td>
+    <td width="50%" valign="top">
       <a href="experiments/052-cron-schedule"><img src="experiments/052-cron-schedule/preview.gif" width="100%" alt="Dragging across a week of hours while the cron line and the next three runs update"></a>
       <br><b><a href="experiments/052-cron-schedule">Cron schedule</a></b>
       <br>Drag across the week to write a cron line.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/053-subnet-planner"><img src="experiments/053-subnet-planner/preview.gif" width="100%" alt="Splitting a block of 256 addresses into smaller subnets and merging two back together"></a>
       <br><b><a href="experiments/053-subnet-planner">Subnet planner</a></b>
       <br>Split a block of addresses and see how many stay usable.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="experiments/054-merge-conflicts"><img src="experiments/054-merge-conflicts/preview.gif" width="100%" alt="Picking a side for three conflicts as the chosen lines slide into the merged file"></a>
       <br><b><a href="experiments/054-merge-conflicts">Merge conflicts</a></b>
       <br>Pick a side, or both, and watch the merged file come together.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/055-jwt-inspector"><img src="experiments/055-jwt-inspector/preview.gif" width="100%" alt="Pointing at claims to light up their characters in a token, then changing the role and signing it again"></a>
       <br><b><a href="experiments/055-jwt-inspector">JWT inspector</a></b>
       <br>See which characters hold each claim, then edit and sign the token again.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="experiments/046-docker-layers"><img src="experiments/046-docker-layers/preview.gif" width="100%" alt="Dragging a line of a Dockerfile lower so more layers stay in cache and the next build is faster"></a>
       <br><b><a href="experiments/046-docker-layers">Docker layer cache</a></b>
       <br>Reorder a Dockerfile and see which layers get reused.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/050-database-index"><img src="experiments/050-database-index/preview.gif" width="100%" alt="A query reading all 710 pages of a table, then only 6 after an index is added"></a>
       <br><b><a href="experiments/050-database-index">Database index</a></b>
       <br>See how many pages a query reads with and without an index.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="experiments/051-bundle-size"><img src="experiments/051-bundle-size/preview.gif" width="100%" alt="Switching libraries to lazy loading so their cubes fly off the first load"></a>
       <br><b><a href="experiments/051-bundle-size">Bundle size</a></b>
       <br>Lazy-load libraries and watch the first load shrink.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/043-answer-sources"><img src="experiments/043-answer-sources/preview.gif" width="100%" alt="An agent checking seven sources about MCP, then their logos flying into the written answer beside the facts they support"></a>
       <br><b><a href="experiments/043-answer-sources">Research agent</a></b>
       <br>Each source an agent checks becomes a citation in its answer.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="experiments/029-webhook-retries"><img src="experiments/029-webhook-retries/preview.gif" width="100%" alt="Replaying one failed webhook, then dragging across an outage and replaying nine more, with one rejected for a missing currency"></a>
       <br><b><a href="experiments/029-webhook-retries">Webhook retries</a></b>
       <br>Drag across failed deliveries to replay them in order.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/017-rollout"><img src="experiments/017-rollout/preview.gif" width="100%" alt="Dragging a release to 60 percent of traffic until squares turn red, rolling back, then taking the fixed version to everyone"></a>
       <br><b><a href="experiments/017-rollout">Gradual rollout</a></b>
       <br>Send a new version to more traffic, or roll it back.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="experiments/010-bisect"><img src="experiments/010-bisect/preview.gif" width="100%" alt="A card testing commits, halving the suspects each time until it finds the one that broke checkout, then reverting it"></a>
       <br><b><a href="experiments/010-bisect">Find the bad commit</a></b>
       <br>Sixty-four commits, six tests. Follow the search row by row.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="experiments/013-animation-performance"><img src="experiments/013-animation-performance/preview.gif" width="100%" alt="Two cards charting slow frames in red, which drop to one square per frame after switching to transform and opacity"></a>
       <br><b><a href="experiments/013-animation-performance">Animation performance</a></b>
