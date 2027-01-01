@@ -1,0 +1,21 @@
+// VS Code's default macOS shortcuts on the letter keys, read on 1 January 2027 from
+// https://github.com/microsoft/vscode-docs/blob/main/build/keybindings/doc.keybindings.osx.json
+// Letters it only uses inside the terminal or the built-in browser count as free.
+const E = 'editor.action.', W = 'workbench.action.', V = 'workbench.view.';
+export const COMMANDS = [
+  ['cmd+w', 'Close tab', 'x', 'file', `${W}closeActiveEditor`], ['cmd+e', 'Find selection', 'magnifying-glass', 'find', 'actions.findWithSelection'], ['cmd+t', 'Go to any symbol', 'hash', 'find', `${W}showAllSymbols`], ['cmd+u', 'Undo cursor', 'arrow-u-up-left', 'edit', 'cursorUndo'], ['cmd+i', 'Suggest', 'sparkle', 'edit', `${E}triggerSuggest`], ['cmd+o', 'Open file', 'upload-simple', 'file', `${W}files.openFile`], ['cmd+p', 'Quick open', 'lightning', 'find', `${W}quickOpen`],
+  ['cmd+s', 'Save', 'check', 'file', `${W}files.save`], ['cmd+d', 'Select next match', 'cursor-click', 'edit', `${E}addSelectionToNextFindMatch`], ['cmd+f', 'Find', 'magnifying-glass', 'find', 'actions.find'], ['cmd+g', 'Find next', 'arrow-down', 'find', `${E}nextMatchFindAction`], ['cmd+j', 'Toggle panel', 'browser', 'view', `${W}togglePanel`], ['cmd+l', 'Select line', 'text-t', 'edit', 'expandLineSelection'], ['cmd+b', 'Toggle sidebar', 'sidebar-simple', 'view', `${W}toggleSidebarVisibility`], ['cmd+n', 'New file', 'plus', 'file', `${W}files.newUntitledFile`],
+  ['shift+cmd+w', 'Close window', 'x', 'file', `${W}closeWindow`], ['shift+cmd+e', 'Explorer', 'stack', 'view', `${V}explorer`], ['shift+cmd+t', 'Reopen tab', 'clock-counter-clockwise', 'file', `${W}reopenClosedEditor`], ['shift+cmd+y', 'Debug console', 'bug', 'view', 'workbench.debug.action.toggleRepl'], ['shift+cmd+u', 'Output', 'list-checks', 'view', `${W}output.toggleOutput`], ['shift+cmd+i', 'Chat agent', 'chat-circle', 'view', `${W}chat.openagent`], ['shift+cmd+o', 'Go to symbol', 'hash', 'find', `${W}gotoSymbol`], ['shift+cmd+p', 'All commands', 'command', 'find', `${W}showCommands`],
+  ['shift+cmd+a', 'Agents window', 'sparkle', 'view', `${W}openAgentsWindow`], ['shift+cmd+s', 'Save as', 'copy', 'file', `${W}files.saveAs`], ['shift+cmd+d', 'Run and debug', 'play', 'view', `${V}debug`], ['shift+cmd+f', 'Search', 'magnifying-glass', 'find', `${V}search`], ['shift+cmd+g', 'Find previous', 'arrow-up', 'find', `${E}previousMatchFindAction`], ['shift+cmd+h', 'Replace in files', 'swap', 'find', `${W}replaceInFiles`], ['shift+cmd+j', 'Search details', 'dots-three-circle', 'find', `${W}search.toggleQueryDetails`], ['shift+cmd+k', 'Delete line', 'minus-circle', 'edit', `${E}deleteLines`], ['shift+cmd+l', 'Select all matches', 'cursor-click', 'edit', `${E}selectHighlights`],
+  ['shift+cmd+x', 'Extensions', 'package', 'view', `${V}extensions`], ['shift+cmd+c', 'External terminal', 'browser', 'view', `${W}terminal.openNativeConsole`], ['shift+cmd+v', 'Markdown preview', 'eye', 'view', 'markdown.togglePreview'], ['shift+cmd+b', 'Build', 'hammer', 'edit', `${W}tasks.build`], ['shift+cmd+n', 'New window', 'plus', 'file', `${W}newWindow`], ['shift+cmd+m', 'Problems', 'warning', 'view', 'workbench.actions.view.problems'],
+].map(([key, name, icon, group, command], id) => ({ id, key, name, icon, group, command }));
+// Kept by macOS, by the editor's basics, or as the first half of two-step shortcuts.
+export const LOCKED = { 'cmd+q': 'Quit', 'cmd+a': 'Select all', 'cmd+h': 'Hide window', 'cmd+k': 'Two-step shortcuts', 'cmd+z': 'Undo', 'cmd+x': 'Cut', 'cmd+c': 'Copy', 'cmd+v': 'Paste', 'cmd+m': 'Minimize', 'shift+cmd+q': 'Log out', 'shift+cmd+z': 'Redo' };
+export const START = COMMANDS.map((c) => c.key);
+export const on = (keys, key) => keys.indexOf(key);
+// Moves one shortcut. If the key is taken, the two swap. A locked key refuses.
+export function bind(keys, id, key) {
+  if (LOCKED[key]) return null; const other = on(keys, key), next = [...keys]; if (other >= 0) next[other] = keys[id]; next[id] = key; return next;
+}
+// What VS Code's own keybindings.json needs: remove the old default, then add the new key.
+export const file = (keys) => COMMANDS.filter((c) => keys[c.id] !== c.key).flatMap((c) => [{ key: c.key, command: `-${c.command}` }, { key: keys[c.id], command: c.command }]);

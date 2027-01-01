@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shortcut editor</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+:root { --stop: color-mix(in oklab, #c76700, #ffac4d var(--mix)); --file: #2b7fff; --find: #8b5cf6; --view: #0d9f8c; --edit: #db4c9a; }
+main { width: 592px; }
+#top { height: 70px; }
+#tile { position: absolute; left: 14px; top: 15px; width: 40px; height: 40px; border-radius: 11px; color: var(--c); background: color-mix(in oklab, var(--c) 14%, var(--card)); }
+#tile > div { position: absolute; left: 11px; top: 11px; width: 18px; height: 18px; }
+#name { position: absolute; left: 67px; top: 14px; height: 22px; font-size: 16.5px; font-weight: 640; line-height: 22px; }
+#sub { position: absolute; left: 67px; top: 37px; height: 18px; font-size: 13.5px; line-height: 18px; color: color-mix(in oklab, var(--quiet), var(--stop) calc(var(--no, 0) * 100%)); }
+#name span, #sub span, #act p span { position: absolute; left: 0; white-space: nowrap; }
+#combo { position: absolute; right: 14px; top: 17px; display: flex; gap: 5px; }
+#combo i { position: relative; width: 36px; height: 36px; overflow: hidden; border-radius: 9px; font-style: normal; font-size: 16px; font-weight: 600; line-height: 35px; text-align: center; color: var(--ink); background: var(--card); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--ink) 14%, var(--card)), inset 0 -2.5px 0 color-mix(in oklab, var(--ink) 9%, var(--card)); }
+#board { height: 207px; }
+.key { position: absolute; width: 52px; height: 58px; border-radius: 10px; background: color-mix(in oklab, var(--card), var(--ink) calc(var(--lock, 0) * 4.5% + var(--down, 0) * 9%)); box-shadow: inset 0 0 0 1px color-mix(in oklab, color-mix(in oklab, var(--ink) 12%, var(--card)), var(--aim-c, var(--ink)) calc(var(--aim, 0) * 100%)), inset 0 -3px 0 color-mix(in oklab, color-mix(in oklab, var(--ink) 8%, var(--card)), var(--aim-c, var(--ink)) calc(var(--aim, 0) * 45%)); transform: translateY(calc(var(--down, 0) * 1.5px + var(--p, 0) * 1px)); }
+.key b { position: absolute; left: 9px; top: 6px; z-index: 2; font-size: 13px; font-weight: 600; line-height: 17px; color: color-mix(in oklab, var(--ink), var(--quiet) calc(var(--lock, 0) * 70%)); }
+.key .pad { position: absolute; right: 9px; bottom: 11px; width: 13px; height: 13px; color: color-mix(in oklab, var(--quiet) 60%, var(--card)); opacity: var(--lock, 0); }
+.mod { width: 80px; text-align: left; }
+.mod b { left: 12px; top: 8px; font-size: 17px; line-height: 20px; } .mod small { position: absolute; left: 12px; bottom: 11px; font-size: 12px; font-weight: 500; line-height: 14px; color: var(--quiet); }
+.cap { position: absolute; left: 0; top: 0; width: 52px; height: 58px; border-radius: 10px; cursor: grab; touch-action: none; background: color-mix(in oklab, var(--c) calc(13% + var(--hot, 0) * 8%), var(--card)); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--c) calc(30% + var(--new, 0) * 70%), var(--card)), inset 0 -3px 0 color-mix(in oklab, var(--c) calc(26% + var(--new, 0) * 40%), var(--card)), 0 14px 22px -8px rgb(0 0 0 / calc(var(--lift, 0) * .34)); }
+.cap svg { position: absolute; right: 9px; bottom: 11px; width: 19px; height: 19px; color: color-mix(in oklab, var(--c), #fff calc(var(--mix) * .22)); }
+.cap b { position: absolute; left: 9px; top: 6px; font-size: 13px; font-weight: 600; line-height: 17px; color: var(--ink); opacity: calc(1 - var(--lift, 0)); }
+#act { height: 62px; }
+#act p { position: absolute; left: 14px; white-space: nowrap; }
+#now { top: 12px; height: 19px; font-size: 14.5px; font-weight: 600; line-height: 19px; } #hint { top: 32px; height: 17px; font-size: 13px; line-height: 17px; color: var(--quiet); }
+#go { position: absolute; right: 11px; top: 12px; width: 150px; height: 38px; border-radius: 11px; font-size: 14.5px; }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>
