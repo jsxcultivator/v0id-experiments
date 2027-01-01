@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request pipeline</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+:root { --go: #2b7fff; --ok: color-mix(in oklab, #1f9d55, #5fd08a var(--mix)); --stop: color-mix(in oklab, #d97706, #ffac4d var(--mix)); --dull: color-mix(in oklab, #d3d3d8, #434349 var(--mix)); }
+main { width: 860px; }
+#pipe { height: 268px; }
+.step { position: absolute; left: 0; top: 14px; width: 152px; height: 166px; border-radius: 13px; text-align: left; background: var(--card); box-shadow: 0 0 0 1px color-mix(in oklab, color-mix(in oklab, var(--ink) 10%, var(--card)), var(--tone) calc(var(--hit, 0) * 100%)), 0 1px 2px rgb(0 0 0 / .05), 0 14px 26px -12px rgb(0 0 0 / calc(var(--lift, 0) * .35)); }
+.step[data-grab] { cursor: grab; touch-action: none; }
+.step .mark { position: absolute; left: 13px; top: 13px; width: 32px; height: 32px; border-radius: 9px; color: color-mix(in oklab, var(--quiet), var(--tone) calc(var(--hit, 0) * 100%)); background: color-mix(in oklab, color-mix(in oklab, var(--quiet) 11%, var(--card)), color-mix(in oklab, var(--tone) 15%, var(--card)) calc(var(--hit, 0) * 100%)); }
+.step .mark svg { position: absolute; left: 8px; top: 8px; width: 16px; height: 16px; }
+.step > svg { position: absolute; right: 13px; top: 16px; width: 10px; height: 15px; fill: color-mix(in oklab, var(--dull), var(--ink) calc(var(--hot, 0) * 55%)); }
+.step b { position: absolute; left: 13px; top: 60px; font-size: 15px; font-weight: 620; line-height: 20px; color: var(--ink); }
+.step .code { position: absolute; left: 13px; top: 82px; font: 400 12.5px/17px "Geist Mono", monospace; letter-spacing: -.03em; color: var(--quiet); }
+.step .what { position: absolute; left: 13px; right: 10px; bottom: 15px; height: 18px; font-size: 13px; font-weight: 560; line-height: 18px; color: color-mix(in oklab, var(--quiet), var(--tone) calc(var(--hit, 0) * 100%)); }
+.what span, .val span, #status span, #why span, #now span { position: absolute; left: 0; white-space: nowrap; }
+#track { position: absolute; left: 0; top: 0; pointer-events: none; fill: none; stroke-width: 2; stroke-linecap: round; }
+#track circle { fill: var(--card); }
+#req { position: absolute; left: 0; top: 0; z-index: 3; height: 32px; width: 118px; border-radius: 10px; font: 500 12.5px/32px "Geist Mono", monospace; letter-spacing: -.03em; text-align: center; color: #fff; background: color-mix(in oklab, var(--go), #c76700 calc(var(--bad, 0) * 100%)); box-shadow: 0 6px 14px -6px rgb(0 0 0 / .35); pointer-events: none; }
+#low { display: flex; gap: 5px; margin-bottom: 5px; }
+#low .sheet { flex: 1; height: 96px; margin: 0; }
+#low h2 { position: absolute; left: 14px; top: 11px; font-size: 13px; font-weight: 520; line-height: 18px; color: var(--quiet); }
+.field { position: absolute; left: 14px; font: 400 13.5px/20px "Geist Mono", monospace; letter-spacing: -.03em; color: var(--quiet); }
+.val { position: absolute; left: 102px; height: 20px; font: 500 13.5px/20px "Geist Mono", monospace; letter-spacing: -.03em; color: color-mix(in oklab, color-mix(in oklab, var(--quiet) 75%, var(--card)), var(--ink) calc(var(--has, 0) * 100%)); }
+#status { position: absolute; left: 14px; top: 33px; height: 26px; font-size: 18px; font-weight: 640; line-height: 26px; color: var(--tint); }
+#why { position: absolute; left: 14px; top: 63px; height: 19px; font: 400 12.5px/19px "Geist Mono", monospace; letter-spacing: -.035em; color: var(--mid); }
+#act { height: 62px; }
+#kinds { position: absolute; left: 12px; top: 15px; width: 320px; }
+#now { position: absolute; left: 352px; top: 22px; height: 18px; font-size: 13.5px; line-height: 18px; color: var(--quiet); }
+#go { position: absolute; right: 11px; top: 12px; width: 132px; height: 38px; border-radius: 11px; font-size: 14px; }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partial commit</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+:root { --add: color-mix(in oklab, #1f9d55, #5fd08a var(--mix)); --cut: color-mix(in oklab, #d1434a, #ff8186 var(--mix)); --pick: #2b7fff; --warn: color-mix(in oklab, #c76700, #ffac4d var(--mix)); }
+main { width: 424px; align-self: start; margin-top: 28px; }
+#diff { overflow: hidden; }
+#lines { position: absolute; left: 0; right: 0; top: 9px; }
+.ln { position: absolute; left: 0; right: 0; top: 0; height: 21px; --k: var(--add); font: 400 13px/21px "Geist Mono", monospace; letter-spacing: -.025em; white-space: pre; }
+.ln.cut { --k: var(--cut); }
+.ln .wash { position: absolute; inset: 0 5px; border-radius: 5px; background: color-mix(in oklab, var(--k) calc(8% + var(--on, 0) * 11% + var(--hot, 0) * 4%), transparent); opacity: var(--new, 0); }
+.ln .sign2 { position: absolute; left: 44px; color: var(--k); opacity: var(--new, 0); }
+.ln code { position: absolute; left: 61px; font: inherit; color: color-mix(in oklab, color-mix(in oklab, var(--ink) 58%, var(--card)), var(--ink) calc(var(--new, 0) * 100%)); }
+.ln.bad code::after { content: ''; position: absolute; left: var(--from); width: var(--wide); bottom: 2px; height: 1.6px; border-radius: 1px; background: var(--warn); opacity: var(--bad, 0); }
+.box { position: absolute; left: 5px; top: 0; z-index: 2; width: 38px; border-radius: 7px; background: none; touch-action: none; }
+.box i { position: absolute; left: 10px; top: 50%; width: 16px; height: 16px; margin-top: -8px; border-radius: 5.5px; color: #fff; background: color-mix(in oklab, var(--pick) calc(var(--on, 0) * 100%), var(--card)); box-shadow: inset 0 0 0 1.5px color-mix(in oklab, color-mix(in oklab, var(--quiet) 75%, var(--card)), var(--pick) calc(max(var(--on, 0), var(--hot, 0)) * 100%)); transform: scale(calc(1 - var(--p, 0) * .1)); }
+.box svg { position: absolute; left: 3px; top: 3px; width: 10px; height: 10px; opacity: var(--on, 0); transform: scale(calc(.5 + var(--on, 0) * .5)); }
+#commits { height: 52px; overflow: hidden; }
+#node { position: absolute; left: 17px; top: 20px; width: 12px; height: 12px; border-radius: 50%; }
+#msg { position: absolute; left: 42px; top: 8px; font-size: 14px; font-weight: 600; line-height: 19px; }
+#sum { position: absolute; left: 42px; top: 27px; height: 17px; font-size: 12.5px; line-height: 17px; color: var(--quiet); }
+#sum span, #act p span { position: absolute; left: 0; white-space: nowrap; }
+#hash { position: absolute; right: 13px; top: 17px; font-size: 12.5px; line-height: 18px; color: var(--quiet); }
+#bits { position: absolute; left: 0; top: 0; z-index: 3; pointer-events: none; }
+#act { height: 60px; }
+#act p { position: absolute; left: 14px; }
+#now { top: 11px; height: 19px; font-size: 14px; font-weight: 600; line-height: 19px; } #hint { top: 31px; height: 17px; font-size: 12.5px; line-height: 17px; color: var(--quiet); }
+#go { position: absolute; right: 11px; top: 11px; width: 146px; height: 38px; border-radius: 11px; font-size: 14px; }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>

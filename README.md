@@ -142,6 +142,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="experiments/062-request-pipeline"><img src="experiments/062-request-pipeline/preview.gif" width="100%" alt="Dragging the JSON parser in front of the body check, so the request goes from a 500 error to 201 Created"></a>
+      <br><b><a href="experiments/062-request-pipeline">Request pipeline</a></b>
+      <br>Put the steps in order and see where a request stops.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/061-partial-commit"><img src="experiments/061-partial-commit/preview.gif" width="100%" alt="Ticking changed lines in a file, which then move into the commit while the rest stay behind"></a>
+      <br><b><a href="experiments/061-partial-commit">Partial commit</a></b>
+      <br>Commit some of the changes in a file and keep the rest.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="experiments/057-interactive-rebase"><img src="experiments/057-interactive-rebase/preview.gif" width="100%" alt="Dragging a commit onto another to combine them, dropping one, then rebasing as each hash changes"></a>
       <br><b><a href="experiments/057-interactive-rebase">Interactive rebase</a></b>
       <br>Combine, reorder or drop commits and see which hashes change.
