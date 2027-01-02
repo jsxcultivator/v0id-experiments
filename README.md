@@ -142,6 +142,30 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="experiments/067-sql-join"><img src="experiments/067-sql-join/preview.gif" width="100%" alt="Pulling a posts table onto an authors table so the matching rows join, then keeping the rows without a match"></a>
+      <br><b><a href="experiments/067-sql-join">SQL join</a></b>
+      <br>Pull two tables together and choose which rows to keep.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/066-release-version"><img src="experiments/066-release-version/preview.gif" width="100%" alt="Dragging a renamed callback into breaking changes, so the version rolls from 4.3.0 to 5.0.0"></a>
+      <br><b><a href="experiments/066-release-version">Release planner</a></b>
+      <br>Sort the changes and the version number follows.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="experiments/065-env-import"><img src="experiments/065-env-import/preview.gif" width="100%" alt="Dropping a .env file, whose lines turn into a list of variables with hidden values"></a>
+      <br><b><a href="experiments/065-env-import">Env variable import</a></b>
+      <br>Drop in a .env file and check it before adding it.
+    </td>
+    <td width="50%" valign="top">
+      <a href="experiments/064-ignore-rules"><img src="experiments/064-ignore-rules/preview.gif" width="100%" alt="Dragging a file onto .gitignore and choosing between the file, its type and its folder"></a>
+      <br><b><a href="experiments/064-ignore-rules">Gitignore editor</a></b>
+      <br>Drag a file in and choose how much Git should ignore.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="experiments/063-shortcut-editor"><img src="experiments/063-shortcut-editor/preview.gif" width="100%" alt="Dragging a shortcut across a keyboard onto a taken key, so the two shortcuts swap"></a>
       <br><b><a href="experiments/063-shortcut-editor">Shortcut editor</a></b>
       <br>Drag a shortcut to another key. If it's taken, the two swap.

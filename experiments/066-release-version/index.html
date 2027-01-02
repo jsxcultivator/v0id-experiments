@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Release version</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+:root { --major: color-mix(in oklab, #dd6b00, #ffa04a var(--mix)); --minor: color-mix(in oklab, #2b7fff, #6ba6ff var(--mix)); --patch: color-mix(in oklab, #0d9488, #45cfc0 var(--mix)); }
+main { width: 860px; }
+#digits { height: 146px; overflow: hidden; }
+.digit { position: absolute; top: 0; height: 146px; width: 284px; }
+.reel { position: absolute; left: 50%; top: 8px; width: 110px; height: 104px; margin-left: -55px; overflow: hidden; font-size: 104px; font-weight: 640; line-height: 104px; text-align: center; font-variant-numeric: tabular-nums; letter-spacing: -.04em; color: color-mix(in oklab, color-mix(in oklab, var(--ink), var(--card) calc(var(--zero, 0) * 66%)), var(--k) calc(var(--hit, 0) * 100%)); mask-image: linear-gradient(#0000, #000 16%, #000 84%, #0000); }
+.reel span { position: absolute; inset: 0; }
+.digit p { position: absolute; left: 0; right: 0; top: 112px; text-align: center; font-size: 13.5px; font-weight: 560; line-height: 18px; color: color-mix(in oklab, var(--quiet), var(--k) calc(var(--hit, 0) * 100%)); }
+.dot { position: absolute; top: 84px; width: 13px; height: 13px; margin-left: -6.5px; border-radius: 50%; background: color-mix(in oklab, var(--ink) 82%, var(--card)); }
+#board { position: relative; display: flex; gap: 5px; margin-bottom: 5px; }
+.col { flex: 1; height: 262px; margin: 0; }
+.col::after { content: ''; position: absolute; inset: 0; border-radius: 12px; pointer-events: none; box-shadow: inset 0 0 0 1.5px var(--k); opacity: max(var(--hit, 0) * .55, var(--aim, 0)); }
+.col h2 { position: absolute; left: 14px; top: 12px; font-size: 14px; font-weight: 620; line-height: 19px; }
+.col h2 + span { position: absolute; left: 14px; top: 32px; font-size: 13px; line-height: 17px; color: var(--quiet); }
+.col .n { position: absolute; right: 14px; top: 13px; font: 500 13px/18px "Geist Mono", monospace; color: color-mix(in oklab, var(--quiet), var(--k) calc(var(--hit, 0) * 100%)); }
+.col .none { position: absolute; left: 8px; right: 8px; top: 60px; height: 58px; border-radius: 10px; font-size: 13px; line-height: 58px; text-align: center; color: var(--quiet); }
+.col .none svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: color-mix(in oklab, var(--quiet) 42%, var(--card)); stroke-width: 1.2; stroke-dasharray: 4 4; }
+#cards { position: absolute; inset: 0; pointer-events: none; }
+.item { position: absolute; left: 0; top: 0; width: 264px; height: 58px; border-radius: 10px; pointer-events: auto; cursor: grab; touch-action: none; text-align: left; background: color-mix(in oklab, var(--k) calc(5% + var(--hot, 0) * 5%), var(--card)); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--k) 22%, var(--card)), 0 16px 28px -12px rgb(0 0 0 / calc(var(--lift, 0) * .4)); }
+.item svg { position: absolute; left: 12px; top: 21px; width: 10px; height: 16px; fill: color-mix(in oklab, var(--k) 52%, var(--card)); }
+.item b { position: absolute; left: 33px; top: 10px; font-size: 14px; font-weight: 580; line-height: 19px; white-space: nowrap; color: var(--ink); }
+.item span { position: absolute; left: 33px; top: 31px; font: 400 12.5px/17px "Geist Mono", monospace; letter-spacing: -.03em; white-space: nowrap; color: var(--mid); }
+.item span i { font-style: normal; margin-right: 9px; color: var(--quiet); }
+#act { height: 64px; }
+#act p { position: absolute; left: 15px; } #act p span { position: absolute; left: 0; white-space: nowrap; }
+#now { top: 12px; height: 20px; font-size: 15px; font-weight: 620; line-height: 20px; } #hint { top: 33px; height: 18px; font-size: 13.5px; line-height: 18px; color: var(--quiet); }
+#hang { position: absolute; right: 12px; top: 10px; width: 158px; height: 44px; transform-origin: 20px 22px; }
+#go { width: 158px; height: 44px; border-radius: 0; font-size: 15px; clip-path: path(evenodd, 'M22 0H147Q158 0 158 11V33Q158 44 147 44H22Q17 44 14 40L2.5 26Q0 22 2.5 18L14 4Q17 0 22 0ZM15.5 22a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z'); }
+#go .face { left: 22px; }
+#hang:has(:focus-visible) { outline: 2px solid var(--minor); outline-offset: 3px; border-radius: 12px; }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>

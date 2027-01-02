@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQL join</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<style>
+:root { --a: color-mix(in oklab, #2b7fff, #6ba6ff var(--mix)); --b: color-mix(in oklab, #7c4ddb, #b092ff var(--mix)); --dull: color-mix(in oklab, #d3d3d8, #434349 var(--mix)); }
+main { width: 860px; }
+#stage { height: 372px; overflow: hidden; }
+#wires { position: absolute; left: 0; top: 0; fill: none; stroke-width: 1.6; stroke-linecap: round; }
+.head { position: absolute; left: 0; top: 16px; height: 44px; border-radius: 11px; text-align: left; color: var(--ink); background: color-mix(in oklab, var(--k) calc(11% + var(--hot, 0) * 6%), var(--card)); }
+.head .icon { position: absolute; left: 13px; top: 13px; width: 18px; height: 18px; color: var(--k); }
+.head b { position: absolute; left: 41px; top: 11px; font-size: 16px; font-weight: 640; line-height: 21px; }
+.head small { position: absolute; top: 14px; font: 400 12.5px/17px "Geist Mono", monospace; letter-spacing: -.03em; color: color-mix(in oklab, var(--k) 70%, var(--ink)); }
+.head[data-grab] { cursor: grab; touch-action: none; }
+.head .grip { position: absolute; right: 14px; top: 14px; width: 10px; height: 16px; fill: var(--k); }
+.half { position: absolute; left: 0; top: 0; height: 40px; border-radius: 9px; background: color-mix(in oklab, var(--k) calc(var(--tint, 0) * 5%), var(--card)); box-shadow: inset 0 0 0 1px color-mix(in oklab, color-mix(in oklab, var(--ink) 10%, var(--card)), var(--k) calc(var(--tint, 0) * 26%)); }
+.half b, .half span { position: absolute; top: 10px; line-height: 20px; white-space: nowrap; }
+.half b { font-size: 14.5px; font-weight: 560; color: var(--ink); }
+.half span { font: 400 13px/20px "Geist Mono", monospace; letter-spacing: -.02em; color: var(--quiet); }
+.half span.nil { color: color-mix(in oklab, var(--quiet) 65%, var(--card)); }
+.hole { position: absolute; left: 0; top: 0; height: 40px; border-radius: 9px; background: color-mix(in oklab, var(--ink) calc(var(--h, 0) * 4%), var(--card)); }
+.hole > svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-width: 1.2; stroke-dasharray: 4 4; stroke: color-mix(in oklab, color-mix(in oklab, var(--quiet) 50%, var(--card)), var(--k) calc(var(--kept, 0) * 50% + var(--h, 0) * 50%)); }
+.hole i { position: absolute; left: 13px; top: 13px; width: 14px; height: 14px; color: color-mix(in oklab, var(--quiet), var(--k) calc(var(--h, 0) * 100%)); opacity: calc(1 - var(--kept, 0)); }
+.hole p { position: absolute; left: calc(34px - var(--kept, 0) * 20px); top: 10px; height: 20px; }
+.hole p span { position: absolute; left: 0; font-size: 14px; font-weight: 560; line-height: 20px; white-space: nowrap; color: color-mix(in oklab, var(--mid), var(--k) calc(var(--h, 0) * 100%)); }
+.hole p span.null { font: 400 13px/20px "Geist Mono", monospace; color: var(--quiet); }
+#query { height: 56px; }
+#query code { position: absolute; left: 17px; top: 17px; font: 400 14px/22px "Geist Mono", monospace; letter-spacing: -.03em; white-space: pre; color: var(--mid); }
+#rest { display: inline-block; vertical-align: top; }
+#word { position: relative; display: inline-block; height: 22px; vertical-align: top; }
+#word span { position: absolute; left: 0; font-weight: 600; color: var(--word); }
+#act { height: 64px; }
+#act p { position: absolute; left: 16px; } #act p span { position: absolute; left: 0; white-space: nowrap; }
+#now { top: 12px; height: 20px; font-size: 15px; font-weight: 620; line-height: 20px; } #hint { top: 33px; height: 18px; font-size: 13.5px; line-height: 18px; color: var(--quiet); }
+#sel { position: absolute; left: 12px; top: 15px; width: 0; height: 26px; border-radius: 5px; background: color-mix(in oklab, color-mix(in oklab, var(--a), var(--b)) 22%, var(--card)); }
+#go { position: absolute; inset: 0; border-radius: 12px; background: color-mix(in oklab, var(--ink) calc(var(--h, 0) * 3.5%), transparent); }
+#copy { position: absolute; right: 16px; top: 18px; width: 68px; height: 20px; color: color-mix(in oklab, color-mix(in oklab, var(--quiet), var(--ink) calc(var(--h, 0) * 80%)), color-mix(in oklab, #1c7a45, #6fd394 var(--mix)) calc(var(--ok, 0) * 100%)); }
+#copy i { position: absolute; left: 0; top: 2px; width: 16px; height: 16px; } #copy p { position: absolute; left: 23px; top: 0; } #copy p span { position: absolute; left: 0; font-size: 14px; font-weight: 580; line-height: 20px; white-space: nowrap; }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>

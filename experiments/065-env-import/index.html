@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Environment variables</title>
+<link rel="stylesheet" href="../../lib/base.css">
+<link rel="stylesheet" href="../../lib/card.css">
+<link rel="stylesheet" href="../../lib/tray.css">
+<link rel="stylesheet" href="../../lib/hanken.css">
+<link rel="stylesheet" href="../../lib/button.css">
+<style>
+:root { --go: color-mix(in oklab, #2b7fff, #6ba6ff var(--mix)); --ok: color-mix(in oklab, #1f9d55, #5fd08a var(--mix)); --warn: color-mix(in oklab, #c76700, #ffac4d var(--mix)); --stripe: color-mix(in oklab, #635bff, #8f89ff var(--mix)); --postgresql: color-mix(in oklab, #4169e1, #7f9cf0 var(--mix)); --redis: #ff4438; --resend: var(--ink); --sentry: color-mix(in oklab, #362d59, #a79bdc var(--mix)); --plain: var(--quiet); }
+main { position: relative; width: 640px; align-self: start; margin-top: 44px; }
+#now-set, #import { overflow: hidden; }
+#rows { position: absolute; inset: 0; pointer-events: none; }
+.var { position: absolute; left: 4px; top: 0; width: 632px; height: 46px; }
+.var > * { pointer-events: auto; }
+.wash { position: absolute; inset: 1px 6px; border-radius: 9px; background: color-mix(in oklab, var(--tone, var(--ok)) 12%, var(--card)); opacity: var(--wash, 0); }
+.logo { position: absolute; left: 15px; top: 9px; width: 28px; height: 28px; border-radius: 50%; color: var(--c); background: var(--card); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--ink) 10%, var(--card)); }
+.logo svg { position: absolute; left: 7px; top: 7px; width: 14px; height: 14px; }
+.key, .val, .bit { position: absolute; left: 0; top: 13px; font: 400 13.5px/20px "Geist Mono", monospace; letter-spacing: 0; white-space: pre; }
+.key { font-weight: 560; color: var(--ink); }
+.val, .bit { color: var(--quiet); }
+.val { max-width: 226px; overflow: hidden; text-overflow: ellipsis; }
+.eye { position: absolute; left: 460px; top: 9px; width: 28px; height: 28px; border-radius: 8px; color: color-mix(in oklab, var(--quiet), var(--ink) calc(var(--h, 0) * 70%)); background: color-mix(in oklab, var(--ink) calc(var(--h, 0) * 6%), transparent); }
+.eye > div { position: absolute; left: 6.5px; top: 6.5px; width: 15px; height: 15px; }
+.right { position: absolute; right: 13px; top: 8px; width: 128px; height: 30px; }
+.right p { position: absolute; right: 4px; top: 5px; height: 20px; width: 124px; }
+.right p span { position: absolute; right: 0; font-size: 13px; font-weight: 560; line-height: 20px; white-space: nowrap; color: var(--said, var(--quiet)); }
+.right .seg { height: 30px; }
+.val input { position: absolute; }
+.fill { position: absolute; left: 222px; top: 8px; width: 232px; height: 30px; padding: 0 10px; border: 0; border-radius: 8px; outline: 0; font: 400 13.5px/30px "Geist Mono", monospace; color: var(--ink); background: color-mix(in oklab, var(--ink) 3.5%, var(--card)); box-shadow: inset 0 0 0 1.2px color-mix(in oklab, color-mix(in oklab, var(--ink) 15%, var(--card)), var(--go) calc(var(--focus, 0) * 100%)); caret-color: var(--go); }
+.fill::placeholder { color: var(--quiet); font-family: "Hanken Grotesk", sans-serif; }
+#import { position: relative; }
+#zone { position: absolute; inset: 8px; border-radius: 9px; background: color-mix(in oklab, var(--go) calc(var(--near, 0) * 9%), transparent); }
+#zone svg.edge { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: color-mix(in oklab, color-mix(in oklab, var(--quiet) 48%, var(--card)), var(--go) calc(var(--near, 0) * 100%)); stroke-width: 1.5; stroke-dasharray: 5 4; }
+#zone p { position: absolute; left: 0; right: 0; top: 50%; margin-top: -11px; font-size: 14.5px; font-weight: 540; line-height: 22px; text-align: center; color: color-mix(in oklab, var(--mid), var(--go) calc(var(--near, 0) * 100%)); }
+#act { height: 64px; }
+#act p { position: absolute; left: 16px; } #act p span { position: absolute; left: 0; white-space: nowrap; }
+#now { top: 12px; height: 20px; font-size: 15px; font-weight: 620; line-height: 20px; } #hint { top: 33px; height: 18px; font-size: 13.5px; line-height: 18px; color: var(--quiet); }
+#go { position: absolute; right: 8px; top: 8px; width: 616px; height: 48px; border-radius: 11px; font-size: 15px; }
+#chips { position: absolute; left: 12px; top: 50%; height: 28px; margin-top: -14px; }
+#chips i { position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; color: var(--c); background: var(--card); box-shadow: 0 0 0 2px color-mix(in oklab, #1f6fe8, #3b82f6 var(--mix)); }
+#chips svg { position: absolute; left: 7px; top: 7px; width: 14px; height: 14px; }
+#file { position: absolute; left: 0; top: 0; z-index: 6; width: 176px; height: 58px; border-radius: 13px; text-align: left; cursor: grab; touch-action: none; color: var(--ink); background: var(--card); box-shadow: 0 0 0 .7px var(--line), 0 2px 4px rgb(0 0 0 / .06), 0 calc(6px + var(--lift, 0) * 12px) calc(14px + var(--lift, 0) * 16px) -8px rgb(0 0 0 / calc(.2 + var(--lift, 0) * .16)); }
+#file .grip { position: absolute; left: 14px; top: 21px; width: 10px; height: 16px; fill: color-mix(in oklab, var(--quiet) 60%, var(--card)); }
+#file .icon { position: absolute; left: 36px; top: 17px; width: 24px; height: 24px; color: var(--warn); }
+#file b { position: absolute; left: 71px; top: 10px; font: 560 15px/20px "Geist Mono", monospace; } #file small { position: absolute; left: 71px; top: 31px; font-size: 13px; line-height: 17px; color: var(--quiet); }
+</style>
+<main><section id="tray"></section></main>
+<script type="module" src="./main.js"></script>
+</html>
